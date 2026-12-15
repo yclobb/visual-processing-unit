@@ -1,0 +1,170 @@
+[
+ {
+  "question": "What is the presenter doing in the very first moment she appears on screen (under one second)?",
+  "type": "DETAIL",
+  "key": "jumping with arms and legs spread (a star jump)",
+  "accept": "jumping / leaping with arms out; not standing still",
+  "answers": {
+   "FULL": {
+    "answer": "Walking into place smiling at the camera (arms at her sides)",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "Standing at the table smiling at the camera, about to greet/introduce (arms at sides)",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "Jumping with arms and legs spread out (star jump)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Jumping with arms and legs spread wide (star jump)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Doing a star jump (jumping with arms and legs spread wide)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate times does a full-screen dark blue/purple graphic (no presenter) take over the picture?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2 exactly (a title graphic ~13.5-17 s and an equation graphic ~36-45 s)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the chemical-equation graphic first appear?",
+  "type": "WHEN",
+  "key": "about 36 s",
+  "accept": "33-39 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "37",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 37 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 36.5 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 36.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the presenter putting on safety goggles, or the presenter putting on yellow rubber gloves?",
+  "type": "ORDER",
+  "key": "safety goggles first",
+  "accept": "goggles first (~61 s), then gloves (~63-71 s)",
+  "answers": {
+   "FULL": {
+    "answer": "Safety goggles first (~61 s), then gloves (~63 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "Safety goggles first",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Safety goggles first",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Safety goggles first",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Safety goggles first",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the deep bass (low-frequency) sound first jump up sharply, after a quiet start?",
+  "type": "SOUND",
+  "key": "about 4 s",
+  "accept": "3-6 s (+-2 s); low band goes from ~-61 to ~-31/-27 dB",
+  "answers": {
+   "FULL": {
+    "answer": "14",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "14",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "about 5 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 4.6 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Comparing the table behind the presenter at around 25 s and at around 55 s, which object has disappeared?",
+  "type": "CHANGE",
+  "key": "the purple balloon",
+  "accept": "purple/lilac balloon (round purple object on the left of the table)",
+  "answers": {
+   "FULL": {
+    "answer": "The purple balloon",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "The purple balloon",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "The purple balloon",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The purple balloon",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "The purple balloon",
+    "mark": 1
+   }
+  }
+ }
+]

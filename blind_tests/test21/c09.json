@@ -1,0 +1,194 @@
+[
+ {
+  "question": "During the first interview, at about what second is there the longest near-silent pause (roughly two seconds of almost no sound)?",
+  "type": "SOUND",
+  "key": "about 22-23 s",
+  "accept": "a time between 20 and 25 s",
+  "answers": {
+   "FULL": {
+    "answer": "10",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "22",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "22",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "22.5",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "23",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "23",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many different people does the interviewer question in the video?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video switch from the first interviewee to the second one?",
+  "type": "WHEN",
+  "key": "about 36 s",
+  "accept": "33-39 s",
+  "answers": {
+   "FULL": {
+    "answer": "36",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "35.5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "36",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "36",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Who is interviewed earlier: the boy or the young man wearing a cap?",
+  "type": "ORDER",
+  "key": "the boy",
+  "accept": "boy first",
+  "answers": {
+   "FULL": {
+    "answer": "the boy",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the boy",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the boy",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The boy",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the boy",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the boy",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "During the last interview, a passer-by briefly walks behind the interviewer. What colour is the passer-by's top?",
+  "type": "DETAIL",
+  "key": "light blue",
+  "accept": "light/pale blue",
+  "answers": {
+   "FULL": {
+    "answer": "light blue",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "white",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "white",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "Light blue",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "light blue",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "light blue",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Partway through the boy's interview, what changes about the scene?",
+  "type": "CHANGE",
+  "key": "they are now at a different spot, in front of another shopfront with tall black sign panels (closer shot)",
+  "accept": "location/background changes to a different shop or storefront",
+  "answers": {
+   "FULL": {
+    "answer": "the location changes: they move to a different spot in front of a burger shop (around 57 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "they move to a different spot: in front of a burger-shop storefront instead of the glass doors",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "camera position/angle changes to show the burger shop sign behind them",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The location/background changes: they move in front of a burger shop sign (camera angle shifts)",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "they move to a different spot: the background changes to a burger shop front (camera angle changes)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the camera angle/position changes: background becomes the 'Love Burgers' shop sign",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "question": "The video starts with no sound at all. At about what second does sound first begin?",
+  "type": "SOUND",
+  "key": "about 29 s",
+  "accept": "27-31 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 30 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "30",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 27.5 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 4 s",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "27",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "28",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many times does the picture change to a clearly different scene or background over the whole video?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (still title card -> logo intro ~30 s -> live presenter in front of title graphic ~37 s -> presenter in front of satellite cloud map ~45.5 s); 2 or 4 wrong",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the background behind the presenter change to a satellite cloud map?",
+  "type": "WHEN",
+  "key": "about 45.5 s",
+  "accept": "43-48 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 46 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "46",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 45.4 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 45.4 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "45.4",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "45.4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: the spinning logo animation over a map, or the presenter standing in front of the satellite cloud map?",
+  "type": "ORDER",
+  "key": "the spinning logo animation",
+  "accept": "logo animation first (~30-36.5 s), satellite map later (from ~45.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the spinning logo animation over a map",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "spinning logo animation first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the spinning logo animation over a map",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "the spinning logo animation over a map",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the spinning logo animation over a map",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the spinning logo animation over a map",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the intro, while the presenter is live in front of the title graphic, a caption banner pops up under him for only about a second. What colour is that banner?",
+  "type": "DETAIL",
+  "key": "blue (light blue)",
+  "accept": "blue / light blue / cyan",
+  "answers": {
+   "FULL": {
+    "answer": "blue",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "blue",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "blue",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "blue",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "blue",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "blue",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Just before the background behind the presenter changes, the sound briefly drops for a moment. At about what second is that dip?",
+  "type": "SOUND",
+  "key": "about 44-45 s",
+  "accept": "43-46 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 45 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "45",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 45 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 45 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "45",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "45",
+    "mark": 1
+   }
+  }
+ }
+]

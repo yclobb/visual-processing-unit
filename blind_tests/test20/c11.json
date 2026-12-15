@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second does the crash on the country road happen?",
+  "type": "WHEN",
+  "key": "about 26 s",
+  "accept": "23-29 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "26",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "26",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "27",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~27 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate drives (different scenes/recordings) does the clip contain?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "4 (sunny country road, night street with cyclists, overcast suburb behind a white truck, forest road with motorcycle)",
+  "answers": {
+   "FULL": {
+    "answer": "4",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: driving at night alongside cyclists, or pulling up close behind a white utility truck?",
+  "type": "ORDER",
+  "key": "driving at night alongside cyclists",
+  "accept": "night/cyclists first (~37.5-58 s), truck later (~68-74 s)",
+  "answers": {
+   "FULL": {
+    "answer": "driving at night alongside cyclists",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "driving at night alongside cyclists",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "driving at night alongside cyclists",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "driving at night alongside cyclists",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the last couple of seconds, what kind of vehicle comes toward the camera on the forest road?",
+  "type": "DETAIL",
+  "key": "a motorcycle",
+  "accept": "motorbike / motorcycle (rider in white helmet)",
+  "answers": {
+   "FULL": {
+    "answer": "a motorcycle",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a motorcycle",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a motorcycle",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "a motorcycle",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Near the end, the sound briefly drops to near silence. At about what second?",
+  "type": "SOUND",
+  "key": "about 74 s",
+  "accept": "72-76 s (+-2 s); 78 s (very end) also accepted only if 74 is given",
+  "answers": {
+   "FULL": {
+    "answer": "75",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "74",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "75",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~74 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right after the crash on the country road, what is left on the road ahead?",
+  "type": "CHANGE",
+  "key": "debris/wreckage scattered across the road (with dust)",
+  "accept": "debris / pieces / wreckage / dust cloud on the road",
+  "answers": {
+   "FULL": {
+    "answer": "scattered debris/wreckage from the crashed vehicle",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "debris scattered across the road (crashed vehicle pushed off to the side)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "debris scattered on the road and the crashed white car stopped ahead",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "debris scattered across the road",
+    "mark": 1
+   }
+  }
+ }
+]

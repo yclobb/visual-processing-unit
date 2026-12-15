@@ -1,0 +1,170 @@
+[
+ {
+  "question": "At about what second does an octopus with bright blue rings first appear?",
+  "type": "WHEN",
+  "key": "about 18 s",
+  "accept": "15-21 s",
+  "answers": {
+   "FULL": {
+    "answer": "13",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "18",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a pink octopus with purple spots crawling over sandy ground, or an orange-brown octopus with dark rings among green algae?",
+  "type": "ORDER",
+  "key": "the pink octopus with purple spots",
+  "accept": "pink/purple-spotted first",
+  "answers": {
+   "FULL": {
+    "answer": "the pink octopus with purple spots",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the pink octopus with purple spots on sandy ground",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the pink octopus with purple spots",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the pink octopus with purple spots on sand",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the pink octopus with purple spots on sandy ground",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot happen between 25 s and 45 s?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "4 (3 or 5 is wrong)",
+  "answers": {
+   "FULL": {
+    "answer": "4",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "A fish swims in front of a coral overhang for a few seconds. What pattern is on its body?",
+  "type": "DETAIL",
+  "key": "horizontal stripes (long thin lengthwise stripes)",
+  "accept": "striped / horizontal or lengthwise stripes",
+  "answers": {
+   "FULL": {
+    "answer": "horizontal stripes (silver with thin orange/brown lengthwise stripes)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "horizontal stripes (dark/white lengthwise stripes)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "horizontal stripes (striped)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "horizontal (lengthwise) stripes",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "horizontal stripes (red/pink lines along the body)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What changes in the very last shot compared with the octopus shown just before it?",
+  "type": "CHANGE",
+  "key": "it becomes an extreme close-up of a yellowish octopus with bright blue rings (previous: brown/orange octopus with dark bands, wider)",
+  "accept": "mentions a much closer close-up AND/OR yellow body with blue rings",
+  "answers": {
+   "FULL": {
+    "answer": "extreme close-up; the octopus flashes bright blue rings instead of dark bands",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it is a close-up and its rings glow bright blue (flashing) instead of dull dark rings",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "extreme close-up of the head/eyes with the bright blue rings glowing, vs the darker brown banded octopus before",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "its rings turn bright glowing blue (close-up of the octopus flashing blue rings)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "close-up where the rings glow bright blue (octopus before had dark rings, no blue)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound become clearly quietest for a few seconds?",
+  "type": "SOUND",
+  "key": "about 47-49 s",
+  "accept": "any time in 45-51 s",
+  "answers": {
+   "FULL": {
+    "answer": "50",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 50 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 48-50 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 48 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "48",
+    "mark": 1
+   }
+  }
+ }
+]

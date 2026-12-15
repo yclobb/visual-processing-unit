@@ -1,0 +1,194 @@
+[
+ {
+  "question": "The video starts almost silent. At about what second does the music become clearly audible?",
+  "type": "SOUND",
+  "key": "about 9-10 s",
+  "accept": "8-12 s",
+  "answers": {
+   "FULL": {
+    "answer": "8",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "11",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "9",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "5",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "8",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "8",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the view first change from the wide shot of the whole room to a close shot of the cellist?",
+  "type": "WHEN",
+  "key": "about 59 s",
+  "accept": "56-62 s",
+  "answers": {
+   "FULL": {
+    "answer": "59",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "58.5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "58",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "59",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "59",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "59",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new camera shot are there in the whole video?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2 (3 acceptable only if the opening camera move is counted as a cut)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a shot of the cellist from the waist up with the bow across the frame, or an extreme close-up of his face with his hand on the neck of the cello?",
+  "type": "ORDER",
+  "key": "the waist-up shot",
+  "accept": "waist-up/medium shot first",
+  "answers": {
+   "FULL": {
+    "answer": "the waist-up shot with the bow across the frame",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the waist-up shot with the bow across the frame",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the waist-up shot with the bow across the frame",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The waist-up shot with the bow across the frame",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the waist-up shot with the bow across the frame",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the waist-up shot with the bow across the frame",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Before the musician is visible, what does the very first shot of the video show?",
+  "type": "DETAIL",
+  "key": "a patterned stone/mosaic floor",
+  "accept": "the floor (patterned, tiled, stone or mosaic)",
+  "answers": {
+   "FULL": {
+    "answer": "the patterned stone/marble floor",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the patterned floor/carpet",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the patterned stone/mosaic floor",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The patterned stone floor (with the title text appearing)",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the patterned floor/carpet",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the patterned (mosaic) stone floor",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "During roughly the first seven seconds, how does the camera reveal the scene?",
+  "type": "CHANGE",
+  "key": "it tilts up from the floor and pulls back to show the cellist seated on a wooden platform in a painted room",
+  "accept": "tilts/pans up from the floor and/or zooms out/pulls back to reveal the cellist on a platform",
+  "answers": {
+   "FULL": {
+    "answer": "it tilts up from the floor to reveal the platform and the seated cellist with title text",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it tilts up slowly from the floor to the platform and then the cellist, with the title text over it",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "it tilts up from the floor to the cellist on his platform with the title text, then widens to the room",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "It tilts up from the floor to reveal the cellist seated on a platform",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "it tilts up from the floor to reveal the cellist on his platform with the title text",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "it tilts up from the floor and pulls back to show the cellist on the platform with the title text",
+    "mark": 1
+   }
+  }
+ }
+]

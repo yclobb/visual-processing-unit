@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does the first firework burst appear in the sky?",
+  "type": "WHEN",
+  "key": "about 6.5 s",
+  "accept": "any time from 4 to 9 s",
+  "answers": {
+   "FULL": {
+    "answer": "7 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "8",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "6.2",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "6.2 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "6.2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "6",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate moments in the video have very bright white flash-balls lighting up the sky (like glowing lamps)?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (flashes at ~20 s, ~30.5 s, ~42.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "2 (around 20 s and 76-77 s)",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a pair of tilted oval-shaped bursts side by side, or a huge gold burst that fills almost the whole screen?",
+  "type": "ORDER",
+  "key": "the tilted oval pair",
+  "accept": "tilted ovals first (~34.5-37 s), gold screen-filling burst later (~45.5-50 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the huge gold burst (about 22 s) comes first; the tilted ovals are at about 35-37 s",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "huge gold burst first",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "the huge gold burst comes first",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "the huge gold burst (about 22 s) comes first; the tilted oval pair is about 36 s",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "the tilted oval bursts",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the huge gold burst (about 21 s) comes first; the tilted oval pair is at about 36 s",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "The sound cuts out completely for a short time. At about what second does that silence start, and roughly how long does it last?",
+  "type": "SOUND",
+  "key": "starts about 47 s, lasts about 3 s (back at ~50 s)",
+  "accept": "start 45-48 s and duration 2-4 s",
+  "answers": {
+   "FULL": {
+    "answer": "starts about 40 s, lasts about 2 s",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "about 55 s, about 3 s",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "starts about 45 s, lasts about 4 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "starts about 46.4 s, lasts about 3.6 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "46.4 s, about 3.6 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "starts about 46.4 s, lasts about 3.6 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Between 50 s and 60 s the deep bass almost vanishes for a few seconds while the rest of the sound continues. At about what second does the bass come back strongly?",
+  "type": "SOUND",
+  "key": "about 57 s",
+  "accept": "55-59 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 57 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "58",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 57 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 56 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "56",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 56 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the final second, a small new burst appears in the very centre of the dying cloud. What colours is it?",
+  "type": "DETAIL",
+  "key": "blue outside with a green centre",
+  "accept": "blue and green (blue ring/green core); blue alone or green alone = half right at most, other colours wrong",
+  "answers": {
+   "FULL": {
+    "answer": "red and green",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "blue and green",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "blue and green",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "green centre with a blue ring",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "blue and green",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "blue and green",
+    "mark": 1
+   }
+  }
+ }
+]

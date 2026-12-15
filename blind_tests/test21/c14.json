@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does the small yellow rubber duck first appear?",
+  "type": "WHEN",
+  "key": "about 4.5-5 s",
+  "accept": "3-8 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 4 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 5.4 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 5 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "For a moment, more than one rubber duck is on screen at once. How many ducks are visible together then?",
+  "type": "DETAIL",
+  "key": "2",
+  "accept": "2 (around 15.5-17 s)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot are there between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "6",
+  "accept": "5-7",
+  "answers": {
+   "FULL": {
+    "answer": "6",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "6",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "6",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a grey bucket full of white lumps shown close up, or a clear, transparent stream pouring from a nozzle into a container?",
+  "type": "ORDER",
+  "key": "the bucket of white lumps",
+  "accept": "white lumps first (~39.5-42 s), clear stream later (~67.5-73 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the grey bucket of white lumps (about 40 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "grey bucket of white lumps first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the grey bucket of white lumps",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "the grey bucket of white lumps",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the grey bucket of white lumps",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the grey bucket of white lumps (about 39 s)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the sound first starts, how many times does it drop briefly to near-total silence?",
+  "type": "SOUND",
+  "key": "3",
+  "accept": "3 (around 28 s, 41 s, 62 s); short dips that stay audible don't count",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the close-up of the bucket of white pieces (around 39-42 s), how do the white pieces change?",
+  "type": "CHANGE",
+  "key": "round white balls get flattened/pressed into a flatter layer",
+  "accept": "anything saying the round lumps become flattened, pressed, squashed or melted into a flat mass",
+  "answers": {
+   "FULL": {
+    "answer": "they change from round, lumpy balls into flat rectangular bricks/blocks",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "they shift and settle into a new pile (rearrange)",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "they pile up / more white pieces appear",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "more white pieces drop in and the pile grows",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "more white pieces get added and pile up / shift as they are mixed",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "more pieces are added and the pile grows / they shift and settle",
+    "mark": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second does the video cut to a close-up of the lecturer holding the white ball right under his chin?",
+  "type": "WHEN",
+  "key": "About 15 s",
+  "accept": "12-18 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "15 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "15",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "15",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "15",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the lecturer raising one arm high over his head while the ball hangs near his legs, or him standing in a dark area next to a metal wall bracket holding the ball beside his face?",
+  "type": "ORDER",
+  "key": "Raising his arm high comes first",
+  "accept": "arm raised first (~46 s), bracket/dark area later (~55-58 s)",
+  "answers": {
+   "FULL": {
+    "answer": "Raising his arm over his head (about 46 s) comes first",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "raising one arm high with the ball near his legs (about 46 s) comes first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "raising one arm high with the ball near his legs",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "raising one arm with the ball near his legs",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate times does the video cut to a shot of the dark wall bracket with no person in it?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the first shot of the empty dark wall bracket, what briefly swings through the frame?",
+  "type": "DETAIL",
+  "key": "The white ball",
+  "accept": "white ball / the ball (pendulum bob)",
+  "answers": {
+   "FULL": {
+    "answer": "The white ball (swinging on its string)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the white ball (swinging on its string)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the white ball (swinging on its string)",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the white ball (pendulum)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Between 20 s and 40 s, how many times does the sound drop to near-total silence for a moment?",
+  "type": "SOUND",
+  "key": "4",
+  "accept": "3-5 (dips at about 25, 28, 34, 37 s)",
+  "answers": {
+   "FULL": {
+    "answer": "1",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "2",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "Up to about 38 s he holds the ball in his hands. How is the ball different in the shots right after, at about 40-45 s?",
+  "type": "CHANGE",
+  "key": "It hangs from a string/wire and swings near the floor while he walks",
+  "accept": "hanging/swinging on a string or rope near the floor, no longer held",
+  "answers": {
+   "FULL": {
+    "answer": "The ball now hangs on a string like a pendulum instead of being held",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it hangs on a string near the floor, swinging like a pendulum, not held in his hands",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "it hangs on a string and swings like a pendulum instead of being held",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "it hangs on a string and swings as a pendulum",
+    "mark": 1
+   }
+  }
+ }
+]

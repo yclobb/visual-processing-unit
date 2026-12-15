@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Near the start, at about what second does the sound go completely silent, and for about how long?",
+  "type": "SOUND",
+  "key": "about 4 s, for about 2 s",
+  "accept": "silence starting 3-5 s and lasting 1-3 s",
+  "answers": {
+   "FULL": {
+    "answer": "At about 6 s, for about 1 s",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "at about 0 s, for about 2 s",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "at about 6 s, for about 1 s",
+    "mark": 0.5
+   },
+   "VPU2": {
+    "answer": "At about 3 s, for about 2.5 s (until about 5.5-6 s)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What flag is shown waving next to a ship early in the video?",
+  "type": "DETAIL",
+  "key": "the flag of Finland",
+  "accept": "Finnish flag / white flag with a blue cross",
+  "answers": {
+   "FULL": {
+    "answer": "The Finnish flag (blue cross on white)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the Finnish flag",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the Finnish flag",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The Finnish flag (white with a blue cross)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a tall dark tower against a cloudy sky, or a large group of people posing together?",
+  "type": "ORDER",
+  "key": "the tower",
+  "accept": "tower first (~12.5 s), group later (~15 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The tall dark tower (about 13 s) comes first; the group pose is about 15 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the tall dark tower against a cloudy sky",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the tall dark tower",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The tall dark tower comes first",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot are there between 20 and 30 seconds?",
+  "type": "COUNT",
+  "key": "5",
+  "accept": "4-6",
+  "answers": {
+   "FULL": {
+    "answer": "6",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does a skater first fall and end up on the ground?",
+  "type": "WHEN",
+  "key": "about 45 s",
+  "accept": "43-48 s",
+  "answers": {
+   "FULL": {
+    "answer": "45",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "45",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "67",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "55",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "What does the long-haired skater do right after his trick at about 64-65 seconds?",
+  "type": "CHANGE",
+  "key": "raises his fist / arm in celebration and smiles",
+  "accept": "celebrates: fist pump, arm raised, smiling",
+  "answers": {
+   "FULL": {
+    "answer": "He celebrates: raises his arm, smiling and cheering",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "raises his arm and celebrates, smiling",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "he rides away / rolls off past the camera",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "He crouches low and celebrates (fist pump) as he rolls away",
+    "mark": 1
+   }
+  }
+ }
+]

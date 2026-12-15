@@ -1,0 +1,170 @@
+[
+ {
+  "question": "In the first close-up of the blonde woman's face, what changes about her eyes?",
+  "type": "CHANGE",
+  "key": "they open (closed at first, then open)",
+  "accept": "eyes go from closed to open",
+  "answers": {
+   "FULL": {
+    "answer": "they are closed at first, then she opens them",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "she winks (one eye closes)",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "she winks",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "she winks (one eye closes)",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "she winks",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does a small light-blue vehicle pull up and stop for the hitchhiking woman?",
+  "type": "WHEN",
+  "key": "about 16 s",
+  "accept": "13-19 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "17",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "17",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "17",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "17",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: the woman clinging to the back of a big truck while on roller skates, or a scene around a pool table?",
+  "type": "ORDER",
+  "key": "the truck on roller skates",
+  "accept": "truck first (~44-50 s), pool table later (~59-62 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the woman clinging to the truck on roller skates (about 44 s), before the pool table (about 59 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "clinging to the back of the truck",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "clinging to the truck on roller skates",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "clinging to the truck on roller skates",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the woman clinging to the truck on roller skates",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Seen through a car window, a green pickup truck drives alongside. How many men are riding in the back of it?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In a brief underwater shot, what large animal swims past?",
+  "type": "DETAIL",
+  "key": "a shark",
+  "accept": "shark",
+  "answers": {
+   "FULL": {
+    "answer": "a shark",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a shark",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a shark",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "a shark",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "a shark",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the quiet opening, the music settles at one level, then later steps up to clearly louder for a long stretch. At about what second does that second step up happen?",
+  "type": "SOUND",
+  "key": "about 43-44 s",
+  "accept": "41-46 s (+-2 s)",
+  "answers": {
+   "FULL": {
+    "answer": "44",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "45",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "34",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "34",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "34",
+    "mark": 0
+   }
+  }
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "question": "Shortly after the charging cable is shown, a small tool is held up close to the camera for about two seconds. What is it?",
+  "type": "DETAIL",
+  "key": "a SIM-card ejector pin",
+  "accept": "SIM ejector / SIM tool / small metal pin with a loop",
+  "answers": {
+   "FULL": {
+    "answer": "A SIM ejector tool (SIM pin)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "A SIM ejector tool (SIM card pin)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "SIM ejector pin tool",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A SIM-ejector tool (pin)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "A SIM ejector pin (SIM card tool)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is unboxed first: the screen protector kit (black box with curved line pattern), or the brown leather case?",
+  "type": "ORDER",
+  "key": "the screen protector kit",
+  "accept": "screen protector first (~18 s), leather case later (~62 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The screen protector kit",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "The screen protector kit",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Screen protector kit",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The screen protector kit",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "The screen protector kit",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many different cases are fitted onto the new phone during the video?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (a white/clear silicone case, a dark-framed case with a brown leather back, a fully tan leather case); the old dark-brown case only shown beside it does not count",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "2",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second are two leather-cased phones shown side by side, one darker brown and one lighter tan?",
+  "type": "WHEN",
+  "key": "about 74 s",
+  "accept": "71-77 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "74",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "74",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 74 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 74 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 74 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the middle of the video there is a long stretch with only quiet background sound and no handling noises. Roughly from when to when?",
+  "type": "SOUND",
+  "key": "about 39 s to 54 s",
+  "accept": "start 37-41 s and end 52-56 s; level steady around -50 dB, louder again from ~55 s",
+  "answers": {
+   "FULL": {
+    "answer": "About 41 s to 56 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "About 41 s to 54 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 40 s to 54 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 42 s to 53 s",
+    "mark": 0.5
+   },
+   "VPU5b": {
+    "answer": "about 41 s to 54 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What is added to the back of the phone in the last few seconds of the video?",
+  "type": "CHANGE",
+  "key": "a grey card wallet with a fold-out stand",
+  "accept": "wallet / card holder (grey) with a kickstand/tab; 'stand' alone or 'wallet' alone accepted",
+  "answers": {
+   "FULL": {
+    "answer": "A Function101 magnetic wallet with a kickstand",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "A wallet with a stand (Function101 MagSafe wallet)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "A wallet with a fold-out stand (Function101 Wallet)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A Function101 card wallet with a fold-out stand",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "A Function101 wallet (card holder with a fold-out stand)",
+    "mark": 1
+   }
+  }
+ }
+]

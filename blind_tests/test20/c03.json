@@ -1,0 +1,146 @@
+[
+ {
+  "question": "The creamy ribbon pasta (fettuccine-style) is served on a white plate. What colour is the plate's rim?",
+  "type": "DETAIL",
+  "key": "Red",
+  "accept": "red / red stripe",
+  "answers": {
+   "FULL": {
+    "answer": "Red",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second is the man first seen putting a forkful of pasta in his mouth?",
+  "type": "WHEN",
+  "key": "About 24.5 s",
+  "accept": "21.5-27.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "25 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "25",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "5",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "10",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Which happens first: olive oil being poured over a plate of green pasta, or hands crushing tomatoes in a bowl?",
+  "type": "ORDER",
+  "key": "Olive oil over the green pasta comes first",
+  "accept": "oil/green pasta first (~25.5 s), tomatoes later (~30 s)",
+  "answers": {
+   "FULL": {
+    "answer": "Olive oil poured over the green pasta comes first",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "olive oil poured over the green pasta (about 26 s) comes first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "olive oil over the green pasta",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "olive oil poured over the green pasta",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot happen between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "11",
+  "accept": "9-13",
+  "answers": {
+   "FULL": {
+    "answer": "11",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "8",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "12",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "12",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "During which stretch of the video does the sound have a strong, sustained deep bass boost (much heavier low end than the rest)?",
+  "type": "SOUND",
+  "key": "About 30 s to 36 s",
+  "accept": "start 28-32 s and end 35-38 s",
+  "answers": {
+   "FULL": {
+    "answer": "About 31-36 s, during the ARRABBIATA title section (guess)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 30-37 s (the Arrabbiata section)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 32-37 s",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "about 30-36 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right after the wide kitchen shot at about the 60 s mark, from what camera angle is the next shot filmed, and what does he handle in it?",
+  "type": "CHANGE",
+  "key": "Straight down from overhead; he handles the stainless steel pans/pot on the stove",
+  "accept": "overhead/top-down view + pan/pot/lid",
+  "answers": {
+   "FULL": {
+    "answer": "Overhead top-down shot; he lifts the lid off a saucepan / handles the pans",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "overhead top-down angle; he handles the steel saucepans/pan",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "overhead top-down shot; he handles the saucepans/pan lid on the stove",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "overhead (top-down) shot; he handles a steel saucepan/pan",
+    "mark": 1
+   }
+  }
+ }
+]

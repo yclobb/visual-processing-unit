@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does the rally end, with the near-court player raising his arms?",
+  "type": "WHEN",
+  "key": "about 75.5 s",
+  "accept": "73-79 s",
+  "answers": {
+   "FULL": {
+    "answer": "76",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "75",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "76",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "75",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "75",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "76",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts (changes of shot) are there in the whole clip?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "exactly 2 (to the close-up of the player ~78 s, to the end graphic ~79.5 s); 'one long wide shot then 2 cuts'",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the camera pulls back to show spectators standing with arms up, or a close-up of the celebrating player?",
+  "type": "ORDER",
+  "key": "camera pulls back to the spectators",
+  "accept": "spectators/wide pull-back first",
+  "answers": {
+   "FULL": {
+    "answer": "camera pulls back to spectators with arms up",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "camera pulls back to spectators with arms up",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "spectators standing with arms up first",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "camera pulls back to spectators with arms up",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "camera pulls back to spectators with arms up first",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the camera pulls back to show spectators with arms up",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the close-up near the end, how many people are visible?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2 (the player and an official/person in a cap at left)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the crowd noise become clearly and steadily louder for the rest of the clip?",
+  "type": "SOUND",
+  "key": "about 70 s",
+  "accept": "67-73 s",
+  "answers": {
+   "FULL": {
+    "answer": "75",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "74",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "70",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "70",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "70",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "72",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colours frame the graphic shown in the very last moment?",
+  "type": "DETAIL",
+  "key": "blue and yellow (on white)",
+  "accept": "blue and yellow; mention of both needed",
+  "answers": {
+   "FULL": {
+    "answer": "blue and white",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "yellow and blue",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "yellow and dark blue",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "dark blue and yellow",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "yellow and dark blue",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "yellow and dark blue (white centre)",
+    "mark": 1
+   }
+  }
+ }
+]

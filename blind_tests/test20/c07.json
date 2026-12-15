@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Between 21 s and 40 s, how many cuts to a new shot are there?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "4 (cuts at ~24, ~28.5, ~34, ~37.5 s); 3 or 5 is wrong",
+  "answers": {
+   "FULL": {
+    "answer": "4",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "5",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "5",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "5",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "The clip opens with a slow sweep over the darkened concert hall. At about what second does it first cut to a close view of individual musicians?",
+  "type": "WHEN",
+  "key": "about 13.5 s",
+  "accept": "10.5-16.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "14",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "14",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "13.4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "13.4 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a close-up of a drum kit, or a young man with glasses playing a French horn?",
+  "type": "ORDER",
+  "key": "the young horn player with glasses",
+  "accept": "horn player first (~58 s), drums later (~66.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "young man with glasses playing French horn",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "French horn player (young man with glasses) first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the young man with glasses playing French horn",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "French horn player (young man with glasses) first",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Just before the conductor close-up around 40 s, a very tight close-up shows part of an instrument being bowed. Which instrument?",
+  "type": "DETAIL",
+  "key": "a cello",
+  "accept": "cello (double bass also accepted); violin/viola wrong",
+  "answers": {
+   "FULL": {
+    "answer": "cello",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "cello",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "double bass",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "cello",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the first few seconds, the sound twice drops sharply and briefly to much quieter. At about which seconds?",
+  "type": "SOUND",
+  "key": "about 39 s and about 62 s",
+  "accept": "both needed, each +-2 s (37-41 and 60-64)",
+  "answers": {
+   "FULL": {
+    "answer": "about 29 s and 52 s",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 24 s and 52 s",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "about 40 and 53",
+    "mark": 0.5
+   },
+   "VPU2": {
+    "answer": "~39 s and ~52 s",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "The final shot of the clip shows a musician who was already seen earlier. What instrument is he playing?",
+  "type": "CHANGE",
+  "key": "French horn (the bald horn player)",
+  "accept": "horn / French horn",
+  "answers": {
+   "FULL": {
+    "answer": "French horn",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "French horn",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "French horn",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "French horn",
+    "mark": 1
+   }
+  }
+ }
+]

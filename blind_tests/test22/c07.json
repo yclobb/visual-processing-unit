@@ -1,0 +1,170 @@
+[
+ {
+  "question": "At about what second does a glowing blue title card with a large number appear, and what number does it show?",
+  "type": "WHEN",
+  "key": "about 55 s; the number 13",
+  "accept": "52-58 s AND 13 (both needed)",
+  "answers": {
+   "FULL": {
+    "answer": "55 s, number 13",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 55.5 s, number 13",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 55 s, number 13",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 55.5 s, 13",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 55 s, number 13",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does a player dive for the ball and end up lying on the floor?",
+  "type": "WHEN",
+  "key": "about 19 s",
+  "accept": "16-22 s",
+  "answers": {
+   "FULL": {
+    "answer": "20",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 19 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 20 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "21",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "A group of fans in big curly wigs is shown briefly. What colour is the wig of the fan in the middle?",
+  "type": "DETAIL",
+  "key": "white (silver/grey)",
+  "accept": "white, silver, grey or light-coloured; neighbours wear blue and red wigs",
+  "answers": {
+   "FULL": {
+    "answer": "white",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "white (grey-white)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "white (silvery white)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "white/silver",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "white/silver",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: fans wearing big curly wigs, or a close-up of a player in a light-blue shirt with a red national flag on it?",
+  "type": "ORDER",
+  "key": "the fans in wigs",
+  "accept": "fans/wigs first",
+  "answers": {
+   "FULL": {
+    "answer": "fans in curly wigs",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "fans in big curly wigs",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the fans in curly wigs",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "fans in curly wigs",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "fans wearing big curly wigs",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How does the table's colour differ between the start of the video and the end?",
+  "type": "CHANGE",
+  "key": "start: dark grey/black top (purple legs); end: blue",
+  "accept": "dark/grey/black at start and blue at the end",
+  "answers": {
+   "FULL": {
+    "answer": "starts dark grey/purple-lit, ends blue",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "purple/grey table at the start, blue table at the end",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "dark grey/black table at the start, blue table at the end",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "starts dark grey/purple, ends blue",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "starts dark grey/purple (purple legs), ends blue",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the low (bass) part of the sound clearly drop and stay low until the end of the video?",
+  "type": "SOUND",
+  "key": "about 64 s",
+  "accept": "61-67 s",
+  "answers": {
+   "FULL": {
+    "answer": "55",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 55 s",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "about 64 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 64 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "64",
+    "mark": 1
+   }
+  }
+ }
+]

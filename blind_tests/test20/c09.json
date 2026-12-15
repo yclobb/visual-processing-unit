@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second does the bright orange engine fire first appear at the base of the rocket?",
+  "type": "WHEN",
+  "key": "About 63.5-64 s",
+  "accept": "60.5-67 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "64",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "64",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "63",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "62",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: the camera switching to a much wider, more distant view of the launch pad, or small round dial graphics appearing in the lower-right corner of the picture?",
+  "type": "ORDER",
+  "key": "The wider, distant view comes first",
+  "accept": "wide/distant view first (~17.5 s), dials later (~53.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The wider, more distant view of the pad (about 18 s) comes first; the dials appear about 54 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the wider, more distant view of the launch pad",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the wider, more distant view of the pad",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The wider, more distant view of the pad (about 17 s) comes first; the dial graphics appear later (about 54 s)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a different camera shot are there in the whole video?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "3-5",
+  "answers": {
+   "FULL": {
+    "answer": "4",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Just before the engines ignite, a brief flash of light appears at the base of the rocket. What colour is it?",
+  "type": "DETAIL",
+  "key": "Green",
+  "accept": "green",
+  "answers": {
+   "FULL": {
+    "answer": "Green",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "green",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "green",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "Green",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the middle of the video there is a long stretch where the sound is clearly quieter (about 10 dB lower) than before and after. Roughly from when to when?",
+  "type": "SOUND",
+  "key": "About 24 s to 46 s",
+  "accept": "start 21-27 s, end 43-49 s",
+  "answers": {
+   "FULL": {
+    "answer": "About 18 s to 32 s",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 17 s to 32 s",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "about 25 s to 41 s",
+    "mark": 0.5
+   },
+   "VPU2": {
+    "answer": "From about 23 s to about 38 s",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "After the wide shots of the rocket rising in an orange glow, what kind of view does the video switch to near the end?",
+  "type": "CHANGE",
+  "key": "A camera on the rocket itself looking down/back at white smoke and the pad (grey, washed-out colours)",
+  "accept": "onboard/rocket-mounted camera view looking down at the smoke/pad",
+  "answers": {
+   "FULL": {
+    "answer": "An onboard camera view looking down from the rocket at the smoke-covered pad",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "an onboard camera looking down from the rocket at the exhaust/smoke clouds",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "an onboard camera on the rocket looking down at the exhaust clouds",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "An onboard camera on the rocket looking down at the pad and the exhaust smoke",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does a strong, steady bass/low-frequency sound start and then continue for the rest of the video?",
+  "type": "SOUND",
+  "key": "about 16 s",
+  "accept": "14-19 s",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "16",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "16",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does a person first appear on screen?",
+  "type": "WHEN",
+  "key": "about 10.5 s (man in green shirt opening the driver door)",
+  "accept": "8-13 s",
+  "answers": {
+   "FULL": {
+    "answer": "11",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "12",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "10.5",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "11",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "10",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown open first in the video: the rear boot/trunk lid or the front bonnet/hood?",
+  "type": "ORDER",
+  "key": "the rear boot/trunk lid",
+  "accept": "trunk/boot/rear lid first",
+  "answers": {
+   "FULL": {
+    "answer": "the rear boot/trunk lid",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "rear boot/trunk lid",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "rear boot/trunk lid",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The rear boot/trunk lid",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the rear boot/trunk lid",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the rear boot/trunk lid",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the head-on shot of the car's front, the headlights briefly flash in a colour different from their usual white. What colour?",
+  "type": "DETAIL",
+  "key": "amber/orange",
+  "accept": "amber, orange or yellow",
+  "answers": {
+   "FULL": {
+    "answer": "amber/orange",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "amber/orange",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "cyan/blue",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "Blue (cyan)",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "blue (cyan)",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "cyan/light blue",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "How many separate times does a person (or a person's hand) appear in the video? Count each continuous stretch once.",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "4",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Around 60 seconds the man stands at the front of the car. What does he do there?",
+  "type": "CHANGE",
+  "key": "closes the bonnet/hood",
+  "accept": "closes/shuts the front hood/bonnet/frunk",
+  "answers": {
+   "FULL": {
+    "answer": "closes the bonnet/hood",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "closes the bonnet/hood",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "closes the bonnet/hood",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "He closes the bonnet/hood",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "He closes the bonnet/hood",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "He closes the bonnet/hood",
+    "mark": 1
+   }
+  }
+ }
+]

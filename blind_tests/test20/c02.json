@@ -1,0 +1,146 @@
+[
+ {
+  "question": "In the close shot of a light-blue attacker dribbling one-on-one past a dark-shirted defender near the goal line (a little after the 50 s mark), what number is on the attacker's back?",
+  "type": "DETAIL",
+  "key": "11",
+  "accept": "11",
+  "answers": {
+   "FULL": {
+    "answer": "11",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "11",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "11",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "11",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video first cut to a close-up of a blond light-blue player's face?",
+  "type": "WHEN",
+  "key": "About 57.5 s",
+  "accept": "55-61 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "58 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "58",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "57.4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "57.4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a close shot of a light-blue player tangling with the goalkeeper in a goalmouth scramble, or the close-up of the blond player's face?",
+  "type": "ORDER",
+  "key": "The goalmouth scramble with the keeper comes first",
+  "accept": "scramble/collision first (~39-45 s), face close-up later (~57.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The goalmouth scramble with the goalkeeper (about 40 s) comes first",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the goalmouth scramble with the goalkeeper (about 40 s) comes first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the goalmouth scramble with the goalkeeper",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the goalmouth scramble with the goalkeeper",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new camera shot happen between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "2-4",
+  "answers": {
+   "FULL": {
+    "answer": "5",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the 60 s mark, at about what second does the deep low rumble of the sound get clearly louder than just before?",
+  "type": "SOUND",
+  "key": "About 64 s",
+  "accept": "62-66 s (+-2 s)",
+  "answers": {
+   "FULL": {
+    "answer": "about 63 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "61",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "68",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "67",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "In the wide shots after the goalmouth action near 66-68 s, the pitch-side advertising boards change colour at a cut. From what colour to what colour?",
+  "type": "CHANGE",
+  "key": "From orange-red to blue",
+  "accept": "orange/red -> blue",
+  "answers": {
+   "FULL": {
+    "answer": "From red/orange to blue",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "from orange/red to blue",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "from orange to blue",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "orange-red to blue",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,170 @@
+[
+ {
+  "question": "Early in the clip a green kart bumps into the player from the right. What race position does the player drop to right after that bump?",
+  "type": "DETAIL",
+  "key": "6th",
+  "accept": "6th (shown only about half a second, ~4.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "5th",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "5th",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "5th",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "5th",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "5th",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "How many separate times during the clip does the player's position show 1st place?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (a brief flash ~17.5 s, ~51.5-53.5 s, and from ~59.5 s to the end)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "2",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does the player take 1st place for good (keeping it until the end of the clip)?",
+  "type": "WHEN",
+  "key": "about 59.5 s",
+  "accept": "57-62 s (+-3 s around 59.5)",
+  "answers": {
+   "FULL": {
+    "answer": "60",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "59",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "60",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "59",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "59",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the player driving through a big cluster of coins that raises the coin count quickly, or the player passing under the large 'Mario Kart' arch over the track?",
+  "type": "ORDER",
+  "key": "the coin cluster",
+  "accept": "coins first (~30-31.5 s) before the arch (~35-36 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the coin cluster (about 29-31 s) comes before the Mario Kart arch (about 34-35 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the coin cluster (~27-31 s) comes first; the arch is at ~35 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "coin cluster first (about 30-33 s, arch about 35 s)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the coin cluster (about 29-31 s, before the arch at about 34 s)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the coin cluster (about 29-31 s) comes first",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The sound level stays fairly steady most of the clip. At about what second is there the clearest sudden drop to a quieter moment?",
+  "type": "SOUND",
+  "key": "about 59 s",
+  "accept": "57-61 s (+-2 s)",
+  "answers": {
+   "FULL": {
+    "answer": "59",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "57",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "63",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "34",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "34",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "What changes about the player's kart in the last couple of seconds of the clip?",
+  "type": "CHANGE",
+  "key": "it opens a glider/wings and flies",
+  "accept": "glider deployed / kart becomes airborne with wings",
+  "answers": {
+   "FULL": {
+    "answer": "its glider opens and it starts flying",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it opens a glider (wings) and starts gliding",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "it deploys a glider / wings and goes airborne",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "it turns into a glider (wings/glider open, it takes off)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "it deploys a glider / flies through the air",
+    "mark": 1
+   }
+  }
+ }
+]

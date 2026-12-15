@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does the screen first go black?",
+  "type": "WHEN",
+  "key": "about 6.5 s",
+  "accept": "4-9 s",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "7.5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "14",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "6.5",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "6.5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many times does the screen go fully black in the clip?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "exactly 2 (~6.5-8.5 s and ~14.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "1",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "On the orange wall, which is painted first: the long-haired robed man's face, or the crowd of small figures on the left?",
+  "type": "ORDER",
+  "key": "the man's face",
+  "accept": "face/robed man first",
+  "answers": {
+   "FULL": {
+    "answer": "the long-haired robed man's face",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the robed man's face",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the robed man's face",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "the face",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the robed man's face",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the robed man's face",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour paint is first brushed over the face area, before the yellow layer and details?",
+  "type": "DETAIL",
+  "key": "white",
+  "accept": "white",
+  "answers": {
+   "FULL": {
+    "answer": "white",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "white",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "white",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "white",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "white",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "white",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the bright, hissy sound at the start stop, leaving a deeper sound?",
+  "type": "SOUND",
+  "key": "about 6 s",
+  "accept": "4-8 s",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "11",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "6",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "6",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What is different about the wall between the start and the end of the clip?",
+  "type": "CHANGE",
+  "key": "brown paper covering at start; orange mural of a robed long-haired man and a crowd at the end",
+  "accept": "must mention brown paper (start) and orange painted mural/portrait (end)",
+  "answers": {
+   "FULL": {
+    "answer": "starts blank white (covered in brown paper); ends orange with a painted mural of the robed man and a crowd in a boat",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it starts blank/covered in brown paper; ends orange with a painted mural of a robed man and a crowd",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "start: blank wall covered in brown paper; end: orange wall with a painted mural (robed man and crowd)",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "blank white wall (under brown paper) at start; painted orange mural of the robed man and a crowd at end",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "start: blank white wall (covered in brown paper); end: orange wall with a mural of the robed man and a crowd",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "at the start it is a blank white wall covered in brown paper; at the end it is orange with a painted mural of the robed man and a crowd",
+    "mark": 1
+   }
+  }
+ }
+]

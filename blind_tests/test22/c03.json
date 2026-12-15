@@ -1,0 +1,170 @@
+[
+ {
+  "question": "During the small dog's run on the course, which obstacle does it go through first: the tunnel or the seesaw (teeter)?",
+  "type": "ORDER",
+  "key": "the tunnel",
+  "accept": "tunnel first (~7.5-8.5 s), seesaw later (~13.5-15.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The tunnel",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "The tunnel",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "The tunnel",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The tunnel",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "The tunnel",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video cut away from the course to show the cheering crowd for the first time?",
+  "type": "WHEN",
+  "key": "about 23.5 s",
+  "accept": "21-26 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "24",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "24",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 23 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 23.5 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 24 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "A graphic wipe flashes on screen for under a second between two shots in the middle of the video. What colour are its lines?",
+  "type": "DETAIL",
+  "key": "gold / yellow",
+  "accept": "gold, yellow or orange-gold diagonal/diamond lines (on purple)",
+  "answers": {
+   "FULL": {
+    "answer": "Gold/yellow",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "Purple and yellow (gold)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Purple and white",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "Gold/yellow",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Gold/yellow",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many different dogs are shown in the whole video?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2 (a small white dog with brown/black ears, and a fluffy grey-merle/white/tan herding dog)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the replay of the small dog's run ends, the video switches to a different dog on a raised platform. What does that dog look like?",
+  "type": "CHANGE",
+  "key": "a fluffy long-haired grey-mottled (blue merle) dog with white chest and tan, like a Shetland sheepdog",
+  "accept": "any description with grey/merle/marbled long fluffy coat, or 'sheltie/collie-type'",
+  "answers": {
+   "FULL": {
+    "answer": "A fluffy long-haired Shetland sheepdog (sheltie), blue merle/grey with white and tan",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "A fluffy blue-merle Shetland sheepdog (grey/tan/white long coat)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "A fluffy blue-merle Shetland sheepdog (grey, white and tan long coat)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A fluffy blue-merle Shetland sheepdog (grey, white and tan, long coat)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "A fluffy blue-merle Shetland sheepdog (grey, white and tan long coat)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound drop clearly quieter for a few seconds before coming back up?",
+  "type": "SOUND",
+  "key": "about 47-49 s",
+  "accept": "any time in 45-51 s (+-2 s); level drops from ~-22 to ~-35 dB",
+  "answers": {
+   "FULL": {
+    "answer": "34",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "33",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "about 30 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "about 46 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 46 s",
+    "mark": 1
+   }
+  }
+ }
+]

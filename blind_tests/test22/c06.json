@@ -1,0 +1,170 @@
+[
+ {
+  "question": "A spinning drum graphic with a big red number appears several times between highlights. Which numbers does it show, in order?",
+  "type": "ORDER",
+  "key": "14, 13, 12, 11",
+  "accept": "exactly this sequence 14,13,12,11 (11 only briefly at the very end)",
+  "answers": {
+   "FULL": {
+    "answer": "14, 13, 12, 11",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "14, 13, 12, 11",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "14, 13, 12, 11",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "14, 13, 12, 11",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "14, 13, 12, 11",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the drum graphic showing 13 appear?",
+  "type": "WHEN",
+  "key": "about 35 s",
+  "accept": "34-38 s (+-3 s around 35)",
+  "answers": {
+   "FULL": {
+    "answer": "35",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 35 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 35 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 35 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "35",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate curling highlights (different games/teams) are shown between the countdown graphics?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "4",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "3 (one between each pair of countdowns; 4 counting the one before 14)",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "3",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a woman in a blue and yellow jacket laughing in front of a scoreboard, or a man in red and white raising his fist in front of a scoreboard?",
+  "type": "ORDER",
+  "key": "the woman laughing (blue/yellow) comes first",
+  "accept": "woman first",
+  "answers": {
+   "FULL": {
+    "answer": "the woman in blue and yellow laughing",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the woman in the blue and yellow jacket laughing",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the woman in blue and yellow (about 32 s) is first",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the woman in blue and yellow laughing",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the woman in the blue and yellow jacket laughing",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What does the man in the red and white jacket do right after his team's final stone comes to rest in the house?",
+  "type": "CHANGE",
+  "key": "raises his fist / arm in the air (celebrates) in front of the scoreboard",
+  "accept": "raises fist or arm / fist pump",
+  "answers": {
+   "FULL": {
+    "answer": "raises his fist in the air and celebrates",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "raises his fist / celebrates",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "raises his fist in the air (fist pump)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "he waves/raises his arm in celebration (fist pump)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "raises his fist / celebrates toward the crowd",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the overall sound first clearly drop (several dB quieter than before) for a couple of seconds?",
+  "type": "SOUND",
+  "key": "about 18-19 s",
+  "accept": "17-21 s",
+  "answers": {
+   "FULL": {
+    "answer": "54",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 39 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "about 18 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "18",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "question": "The sound cuts out completely partway through. At about what second does it cut out, and at about what second does it come back?",
+  "type": "SOUND",
+  "key": "cuts out about 15 s, returns about 36 s",
+  "accept": "cut-out 13-17 s AND return 34-38 s",
+  "answers": {
+   "FULL": {
+    "answer": "cuts out about 10 s, returns about 13 s",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "cuts out ~35 s, back ~38 s",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "cuts out about 15 s, back about 36 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "cuts out about 14.6 s, comes back about 36.5 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "cuts out at 14.6 s, comes back at 36.5 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "cuts out at about 14.6 s, comes back at about 36.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the gymnast begin her first flip / tumbling pass?",
+  "type": "WHEN",
+  "key": "about 25 s",
+  "accept": "23-28 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 24-25 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "24",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 24 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 24.5 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "24.5",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "25",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the sound cutting out, or the gymnast's first flip?",
+  "type": "ORDER",
+  "key": "the sound cutting out",
+  "accept": "sound cuts out first (~15 s), first flip later (~25 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the sound cutting out",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the first flip",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "the sound cutting out",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "the sound cutting out",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the sound cutting out",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the sound cutting out",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate tumbling passes (runs ending in flips through the air) does the gymnast do in the video?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (around 25 s, 41-43 s, 75-77 s)",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right as her first tumbling pass starts, what changes about how the scene is filmed?",
+  "type": "CHANGE",
+  "key": "cut to a different, wider camera angle (from the other end, showing a blue lit banner along the top)",
+  "accept": "any answer saying the camera switches to a different/wider angle or new shot",
+  "answers": {
+   "FULL": {
+    "answer": "the camera cuts to a different angle (a wide shot from the other end of the floor, blurry/panning)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "cuts to a different camera angle (wider, moving/panning side view)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the camera switches to a wide shot and pans to follow her",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "the camera switches to a wider, zoomed-out moving shot following her (motion blur)",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the camera starts panning fast to follow her (motion blur, wider moving shot)",
+    "mark": 0.5
+   },
+   "VPU4": {
+    "answer": "the camera switches to a wider shot from a different angle (zoomed out, showing the arena)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Around 68-69 seconds, what position is the gymnast in for about a second?",
+  "type": "DETAIL",
+  "key": "sitting / kneeling low on the floor",
+  "accept": "sitting, kneeling or crouched down on the floor; standing/jumping wrong",
+  "answers": {
+   "FULL": {
+    "answer": "kneeling on one knee on the floor",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "crouched low on the floor (deep squat/lunge pose)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "crouched low on the floor (deep lunge)",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "kneeling / crouched low on the floor",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "kneeling/crouched low on the floor",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "sitting / lying on the floor",
+    "mark": 1
+   }
+  }
+ }
+]

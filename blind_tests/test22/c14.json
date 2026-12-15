@@ -1,0 +1,170 @@
+[
+ {
+  "question": "At about what second does the video first cut from the wide stage view to a close shot of three girls standing side by side (the middle one in a green sweater)?",
+  "type": "WHEN",
+  "key": "about 14 s",
+  "accept": "11-17 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "14",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "14",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "14",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "14",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "14.0",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: girls scrubbing the floor on hands and knees in front of a staircase, or a row of girls marching straight toward the camera holding buckets?",
+  "type": "ORDER",
+  "key": "scrubbing the floor",
+  "accept": "scrubbing first (~37.5-40 s) before the marching row (~58.5-60 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the girls scrubbing the floor (about 38 s), before the girls marching with buckets (about 59 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "scrubbing the floor in front of the staircase",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "scrubbing the floor in front of the staircase",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "scrubbing the floor in front of the staircase",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "girls scrubbing the floor in front of the staircase",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In a close shot of girls reaching up near a pillar, a large round object glows in the background for a couple of seconds. What colour is it?",
+  "type": "DETAIL",
+  "key": "orange",
+  "accept": "orange / orange-red (a round sun/moon-like disk)",
+  "answers": {
+   "FULL": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "orange",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the last few seconds of the clip, after someone flips over a bed, how many performers are in view?",
+  "type": "COUNT",
+  "key": "1",
+  "accept": "1",
+  "answers": {
+   "FULL": {
+    "answer": "1",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "1",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "1",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "1",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "1",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right at the end, what does that performer grab?",
+  "type": "CHANGE",
+  "key": "a bucket",
+  "accept": "bucket / pail",
+  "answers": {
+   "FULL": {
+    "answer": "a sheet or blanket from the bed",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "a bucket",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a bucket",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "a bucket",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "a pillow",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "The sound has many short dips. Around what time are the two quietest moments of the whole clip, a few seconds apart?",
+  "type": "SOUND",
+  "key": "about 59 s and 62 s",
+  "accept": "any answer placing them within 57-64 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 74 s and 77 s",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "around 72 and 76 s",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "about 59 s and 62 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "around 62 and 65 s",
+    "mark": 0.5
+   },
+   "VPU5b": {
+    "answer": "around 62 s and 65 s",
+    "mark": 0.5
+   }
+  }
+ }
+]

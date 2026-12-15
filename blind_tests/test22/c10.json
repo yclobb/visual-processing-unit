@@ -1,0 +1,170 @@
+[
+ {
+  "question": "At about what second does a girl carrying a pink cup walk up to the drummer?",
+  "type": "WHEN",
+  "key": "about 35 s",
+  "accept": "32-38 s",
+  "answers": {
+   "FULL": {
+    "answer": "36",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 35 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 36 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 36 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "35",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: a girl in a bright pink dress walking past in front, or a girl carrying a pink cup walking up to the drummer?",
+  "type": "ORDER",
+  "key": "the girl with the pink cup",
+  "accept": "pink cup girl first",
+  "answers": {
+   "FULL": {
+    "answer": "the girl carrying the pink cup",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the girl carrying a pink cup walking up to the drummer",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the girl carrying a pink cup",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the girl carrying a pink cup",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the girl carrying a pink cup walking up to the drummer",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does a woman in a purple jacket pass so close to the camera that she fills the right side of the picture?",
+  "type": "WHEN",
+  "key": "about 24.5 s",
+  "accept": "22-27 s",
+  "answers": {
+   "FULL": {
+    "answer": "20",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 24.5 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 24.5 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 24 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "24",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What animal wanders on the pavement near the drummer for a few seconds?",
+  "type": "DETAIL",
+  "key": "a pigeon",
+  "accept": "pigeon / bird",
+  "answers": {
+   "FULL": {
+    "answer": "a pigeon",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a pigeon",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a pigeon",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "a pigeon",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "a pigeon",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour are the drummer's shoes?",
+  "type": "DETAIL",
+  "key": "red",
+  "accept": "red",
+  "answers": {
+   "FULL": {
+    "answer": "red",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many moments of silence or near-silence are there in the sound?",
+  "type": "SOUND",
+  "key": "none (0): the drumming stays at a steady level throughout",
+  "accept": "0 / none / steady throughout",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "0",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "0",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "0",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second is the first chess piece moved on the board?",
+  "type": "WHEN",
+  "key": "about 17.5 s",
+  "accept": "15-20 s",
+  "answers": {
+   "FULL": {
+    "answer": "18",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "17",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "17",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "18",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second is the first arrow drawn on the board?",
+  "type": "WHEN",
+  "key": "about 22 s",
+  "accept": "20-25 s",
+  "answers": {
+   "FULL": {
+    "answer": "22",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "22",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "22",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "23",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Besides yellow, what other colour of square highlighting appears on the board at some point?",
+  "type": "DETAIL",
+  "key": "red",
+  "accept": "red / red-orange",
+  "answers": {
+   "FULL": {
+    "answer": "Red",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "Red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: a black knight is moved, or squares are highlighted in red?",
+  "type": "ORDER",
+  "key": "red highlights first",
+  "accept": "red highlighting first (~43.5 s); black knight moves later (~53 s)",
+  "answers": {
+   "FULL": {
+    "answer": "Squares highlighted in red come first (about 44 s); the black knight moves about 53 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "squares are highlighted in red",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "squares highlighted in red",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "Red highlighting comes first",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound almost completely drop out in the middle of the clip?",
+  "type": "SOUND",
+  "key": "about 35 s",
+  "accept": "33-37 s (40 s alone, the smaller dip, = wrong)",
+  "answers": {
+   "FULL": {
+    "answer": "41",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "40",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "49",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "How many arrows are drawn on the board at the same time at about 59 seconds?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ }
+]

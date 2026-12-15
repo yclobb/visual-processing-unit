@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Between 10.5 s and 30 s, how many cuts to a new shot are there?",
+  "type": "COUNT",
+  "key": "7",
+  "accept": "6-8",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "7",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right after the first wide view of the stage, a different person is shown for about two seconds. Who/what is shown?",
+  "type": "DETAIL",
+  "key": "the DJ at his turntables/decks",
+  "accept": "DJ / bearded man at turntables or mixing desk",
+  "answers": {
+   "FULL": {
+    "answer": "the DJ at the turntables",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the DJ at the turntables",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the DJ at the turntables",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the DJ at the turntables",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second is a high overhead view of the whole arena shown?",
+  "type": "WHEN",
+  "key": "about 25 s",
+  "accept": "22-28 s (+-3 s; shown 24.5-26.5)",
+  "answers": {
+   "FULL": {
+    "answer": "25",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "24.5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "24.5",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~24.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the dancer in the white beanie first go down to the floor and kick his legs upside down (power moves/handstand)?",
+  "type": "WHEN",
+  "key": "about 52-53 s",
+  "accept": "49-56 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "53",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "52",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "53",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~52 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: the DJ, or the overhead view of the whole arena?",
+  "type": "ORDER",
+  "key": "the DJ",
+  "accept": "DJ first (~14 s), overhead view later (~25 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the DJ",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the DJ",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the DJ",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the DJ",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "For one stretch the music's bass gets clearly weaker relative to the mid tones while the overall loudness stays about the same. Roughly from when to when?",
+  "type": "SOUND",
+  "key": "about 30 s to 42 s",
+  "accept": "start 28-33 s and end 39-45 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 32 s to 44 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 44 s to 60 s",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "about 24 to 46",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "~21 s to ~43 s",
+    "mark": 0.5
+   }
+  }
+ }
+]

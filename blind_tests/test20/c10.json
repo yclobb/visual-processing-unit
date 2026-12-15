@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Between 45 s and 75 s, how many times does the video change to a new view?",
+  "type": "COUNT",
+  "key": "5",
+  "accept": "5 (only)",
+  "answers": {
+   "FULL": {
+    "answer": "5",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: the stadium, or the round corncob-shaped towers?",
+  "type": "ORDER",
+  "key": "the round towers",
+  "accept": "round towers first (~24 s), stadium later (~37 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the round corncob-shaped towers",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the round corncob-shaped towers",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the round corncob-shaped towers",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the round corncob-shaped towers",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the first night-time view appear?",
+  "type": "WHEN",
+  "key": "about 66.5 s (river/waterfront at night)",
+  "accept": "63-70 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "67",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "66",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "67",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~66 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the stadium first appear?",
+  "type": "WHEN",
+  "key": "about 36.5 s",
+  "accept": "33.5-39.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "37",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "36",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "~37 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What is on screen at the very start, before the first view of the city?",
+  "type": "DETAIL",
+  "key": "a black screen",
+  "accept": "black / nothing / dark screen",
+  "answers": {
+   "FULL": {
+    "answer": "a black screen",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a black screen",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a black screen",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "a black screen",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At roughly what second does the music's bass (low end) first come in clearly?",
+  "type": "SOUND",
+  "key": "about 22 s",
+  "accept": "19-25 s",
+  "answers": {
+   "FULL": {
+    "answer": "13",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "14",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "38",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "~35 s",
+    "mark": 0
+   }
+  }
+ }
+]

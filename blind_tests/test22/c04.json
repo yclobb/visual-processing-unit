@@ -1,0 +1,170 @@
+[
+ {
+  "question": "What colour is the handheld power tool the man runs along the board edge at the start?",
+  "type": "DETAIL",
+  "key": "red (with black)",
+  "accept": "red / red and black",
+  "answers": {
+   "FULL": {
+    "answer": "Red (red and black)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "Red (red and black planer)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Red (red and black)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Red (red and black)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Red (red and black)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which machine is used on the wood first: the table saw with a flat metal top, or the long dark-green machine with a long flat bed?",
+  "type": "ORDER",
+  "key": "the table saw",
+  "accept": "table saw first (~15.5-49 s), green machine after (~49.5 s on)",
+  "answers": {
+   "FULL": {
+    "answer": "The table saw",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "The table saw",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "The table saw",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The table saw",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "The table saw",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video switch from the table saw to the long green machine?",
+  "type": "WHEN",
+  "key": "about 49.5 s",
+  "accept": "47-52 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "50",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "50",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 49 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 49 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 49 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many different tools or machines are used on the wood in this video?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3 (handheld planer, table saw, long green jointer/planer)",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "3 (hand planer, table saw, jointer)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "While working on the long green machine, how does the way the board is held change partway through?",
+  "type": "CHANGE",
+  "key": "it goes from lying flat (face down, pushed with both palms) to standing upright on its edge",
+  "accept": "flat -> on its edge / vertical against the fence; change at ~65.5 s",
+  "answers": {
+   "FULL": {
+    "answer": "At first the board lies flat and he presses down on its face with both hands; later (~66 s) the board is stood on its edge against the fence",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "At first laid flat and pushed with both palms; later stood on its edge against the fence",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "At first he pushes the board lying flat on the bed with his palms; later he stands it on its edge against the fence",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "At first the board lies flat and he pushes it with both palms on top; later (~65 s) the board is stood on its edge against the fence and pushed upright",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "At first laid flat face-down and pushed with both hands; later (~65 s) stood on its edge against the fence",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does a deep, low-pitched humming (bass) sound start that was not there before?",
+  "type": "SOUND",
+  "key": "about 15 s",
+  "accept": "13-17 s (+-2 s); low band jumps from ~-55 to ~-37 dB as the table saw scene starts",
+  "answers": {
+   "FULL": {
+    "answer": "50",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 15 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 15 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 15 s",
+    "mark": 1
+   }
+  }
+ }
+]

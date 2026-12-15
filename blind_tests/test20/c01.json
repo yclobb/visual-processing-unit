@@ -1,0 +1,146 @@
+[
+ {
+  "question": "Besides the pika, a different small furry animal appears very briefly, standing upright in grass in front of a rock. What animal is it?",
+  "type": "DETAIL",
+  "key": "A weasel/stoat (slender brown animal with a cream chest)",
+  "accept": "weasel, stoat, ermine or mink-like slender mustelid; not pika/marmot/squirrel",
+  "answers": {
+   "FULL": {
+    "answer": "A weasel (stoat/ermine)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "ground squirrel",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "ground squirrel",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "marmot",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does the pika first appear holding a yellow flower in its mouth?",
+  "type": "WHEN",
+  "key": "About 26 s",
+  "accept": "23-29 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "26 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "26",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "63",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "65",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a group of hoofed animals on a steep forested slope, or the pika with a big mouthful of green grass?",
+  "type": "ORDER",
+  "key": "The hoofed animals on the slope come first",
+  "accept": "animals/herd/goats/deer on the slope first (48 s), grass mouthful later (61 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The hoofed animals on the slope (48 s) come first",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the hoofed animals on the slope (about 48 s) come first; the grass mouthful is at about 61 s",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the group of hoofed animals on the slope",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "the hoofed animals on the slope",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot happen between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "6",
+  "accept": "5-7",
+  "answers": {
+   "FULL": {
+    "answer": "6",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Between 25 s and 35 s the sound briefly drops to near silence twice. At about what seconds?",
+  "type": "SOUND",
+  "key": "About 28 s and 33 s",
+  "accept": "both times, each +-1 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 29 s and 35 s (guess)",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "about 27 s and 31 s",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "about 25 s and 35 s",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "about 31 and 33.5",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "Early in the video the pika sits side-on on a rock facing right. What does it do right after?",
+  "type": "CHANGE",
+  "key": "It turns and runs off out of the frame (leaving the rock empty)",
+  "accept": "runs/jumps away, leaves the shot",
+  "answers": {
+   "FULL": {
+    "answer": "It turns away and hops off the rock out of frame",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it turns away from the camera and grooms/scratches itself",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "it lets out a call (opens its mouth to squeak)",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "it runs off / disappears behind the rocks",
+    "mark": 1
+   }
+  }
+ }
+]

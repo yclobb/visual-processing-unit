@@ -1,0 +1,170 @@
+[
+ {
+  "question": "At about what second does the coverage first switch from the high wide view of the whole court to a low, courtside angle for several seconds in the middle of the video?",
+  "type": "WHEN",
+  "key": "about 37 s",
+  "accept": "34-40 s (+-3 s); low angle lasts ~37-41 s",
+  "answers": {
+   "FULL": {
+    "answer": "37",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "38",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 37 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 37 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 37 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At the end of that low courtside shot, what are the players in dark kit doing?",
+  "type": "DETAIL",
+  "key": "raising their arms (celebrating)",
+  "accept": "arms up / celebrating / cheering",
+  "answers": {
+   "FULL": {
+    "answer": "Celebrating, arms raised after winning the point",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "Celebrating (arms raised after winning the point)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Celebrating the point together (huddling/high-fiving)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Celebrating with arms raised",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Celebrating the point (arms raised, cheering/high-fiving)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a quick close-up of celebrating players in white-and-orange shirts, or a white-shirted player diving full-length along the sideline?",
+  "type": "ORDER",
+  "key": "the close-up of celebrating players",
+  "accept": "celebration close-up first (~57-58 s), dive later (~73-74.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The close-up of celebrating players in white-and-orange",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "The close-up of celebrating players",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "The close-up of celebrating white-and-orange players",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The close-up of celebrating players",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "The close-up of celebrating players in white-and-orange shirts",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the brief close-up of celebrating players shortly before the one-minute mark, what colours are their shirts?",
+  "type": "DETAIL",
+  "key": "white with orange",
+  "accept": "white and orange (orange numbers/trim); 'white' alone or 'orange' alone accepted",
+  "answers": {
+   "FULL": {
+    "answer": "White and orange",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "White with orange",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "White and orange",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "White and orange",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "White with orange numbers/trim",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Around 62-64 s the camera swings away from its usual view of the court. Where is the action then?",
+  "type": "CHANGE",
+  "key": "off the court on the left, in the blue area near the stands (players chasing the ball)",
+  "accept": "off court / outside the lines / by the side or stands, left end",
+  "answers": {
+   "FULL": {
+    "answer": "Off the court on the left side, in the free zone beyond the court where players chase the ball",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "Off to the side near the sideline/corner of the court, by the advertising boards (players chasing the ball out of court)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "Near the left sideline/corner of the court, by the stands (off its usual frame)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Out at the far left sideline of the court, near the edge/stands",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "Off to the left side of the court, near the sideline/advertising boards (chasing the ball out of court)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the deep bass (low-frequency) sound jump up sharply after a quieter stretch in the middle of the video?",
+  "type": "SOUND",
+  "key": "about 41 s",
+  "accept": "39-43 s (+-2 s); low band goes from ~-46 to ~-28 dB, right after a dip in total level at ~40 s",
+  "answers": {
+   "FULL": {
+    "answer": "57",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "38",
+    "mark": 0.5
+   },
+   "VPU4": {
+    "answer": "about 50 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "about 40 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "about 40 s",
+    "mark": 1
+   }
+  }
+ }
+]

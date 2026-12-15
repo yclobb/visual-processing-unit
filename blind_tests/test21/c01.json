@@ -1,0 +1,194 @@
+[
+ {
+  "question": "How many cuts to a new scene happen between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "exactly 3 (cat on shower-curtain rod ~26.5 s, cat on red/pink blanket ~30.5 s, stairs ~39 s)",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does the scene with a woman in a cap on a brick-walled porch trying to deal with a cat begin?",
+  "type": "WHEN",
+  "key": "19 s",
+  "accept": "16-22 s",
+  "answers": {
+   "FULL": {
+    "answer": "19",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "20",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "19",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "19",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "19",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "19",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: a black-and-white cat sitting upright in a bathtub, or a cat running down a carpeted staircase?",
+  "type": "ORDER",
+  "key": "cat on the staircase",
+  "accept": "staircase first",
+  "answers": {
+   "FULL": {
+    "answer": "cat running down a carpeted staircase",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "cat running down a carpeted staircase",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "cat running down the staircase",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "cat running down the carpeted staircase",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "cat running down the carpeted staircase comes first",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the cat running down the carpeted staircase",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour is the bag/net the woman on the porch holds?",
+  "type": "DETAIL",
+  "key": "green",
+  "accept": "green / teal-green",
+  "answers": {
+   "FULL": {
+    "answer": "green",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "green",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "green",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "green",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "green",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "green",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound go completely silent?",
+  "type": "SOUND",
+  "key": "about 10-11 s",
+  "accept": "any time 9-12 s",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "12",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "10",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "10 (also a short silence ~6.5)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the scene with the small kitten and a long mirror leaning against furniture, what happens to the mirror?",
+  "type": "CHANGE",
+  "key": "it falls over flat onto the floor",
+  "accept": "falls down / tips over (around 56 s)",
+  "answers": {
+   "FULL": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "it falls over flat onto the floor",
+    "mark": 1
+   }
+  }
+ }
+]

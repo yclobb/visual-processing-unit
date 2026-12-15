@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second does a huge wave appear rising up behind the little chick on the wet sand?",
+  "type": "WHEN",
+  "key": "About 62.5 s",
+  "accept": "59.5-65.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "63",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "63",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "62",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "62",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a tall bird with a long curved beak standing by a dark rock, or a whole flock of small birds running along the shoreline?",
+  "type": "ORDER",
+  "key": "The tall long-beaked bird by the rock comes first",
+  "accept": "long-beaked bird first (~11.5 s), flock later (~20.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The tall bird with the long curved beak by the dark rock (about 12 s); the flock comes at about 21 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the tall bird with the long curved beak by the dark rock",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the tall bird with the long curved beak by the dark rock",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The tall bird with the long curved beak (about 11 s) comes first; the flock running along the shoreline comes later (about 21 s)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot happen between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "5",
+  "accept": "4-6",
+  "answers": {
+   "FULL": {
+    "answer": "5",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "4",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The deep low rumble of the soundtrack suddenly gets much stronger for a few seconds in the second half and then cuts off abruptly. Roughly when does it rise and when does it cut off?",
+  "type": "SOUND",
+  "key": "Rises at about 61-62 s, cuts off at about 67 s",
+  "accept": "rise 59-64 s, cut-off 65-69 s",
+  "answers": {
+   "FULL": {
+    "answer": "Rises at about 62 s, cuts off at about 65 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "rises ~61 s, cuts off ~68 s",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "rises ~65-66 s, cuts off ~69 s",
+    "mark": 0.5
+   },
+   "VPU2": {
+    "answer": "It rises at about 63-64 s and cuts off at about 66-67 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "When the chick walks toward the camera on the sand just before the big group of adult birds is shown, what objects are lying on the sand right next to it?",
+  "type": "DETAIL",
+  "key": "Open shells (clam shells) and orange seaweed",
+  "accept": "shell(s) and/or orange/red seaweed",
+  "answers": {
+   "FULL": {
+    "answer": "Seashells (pinkish shell pieces)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "small shells / pebbles",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "small seashells",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "Small seashells",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Right after the wave towers over the chick, what happens, and where is the chick in the shot after that?",
+  "type": "CHANGE",
+  "key": "The water/foam crashes over it and fills the screen; then the chick is back alone at its nest hollow in the beach grass",
+  "accept": "engulfed by wave/foam, then back at the nest/in the grass",
+  "answers": {
+   "FULL": {
+    "answer": "The wave crashes over the chick (screen filled with foamy water); afterwards the chick is back up in the dune grass, small in the middle of the shot at a distance",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the wave crashes over it (underwater view); afterwards the chick is hiding small in the dune grass far back",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the wave crashes over the chick (screen filled with foamy water); then the chick is back hiding in the grass, small in the middle of the shot",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The wave crashes over the chick and buries it in foam/water; afterwards the chick is back up in the dune grass, sitting in a small hollow in the sand",
+    "mark": 1
+   }
+  }
+ }
+]

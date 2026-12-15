@@ -1,0 +1,194 @@
+[
+ {
+  "question": "After the music starts, there is one long stretch where the bass/low end of the sound mostly drops out. Roughly from what second to what second?",
+  "type": "SOUND",
+  "key": "about 57 s to 66 s",
+  "accept": "start 55-59 s and end 65-69 s",
+  "answers": {
+   "FULL": {
+    "answer": "32 to 40",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "38 to 48",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "56 to 66",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "56 to 66",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "56 to 66",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "56 to 66",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video switch to old-looking footage on a court with a big red-and-black bull logo at centre court?",
+  "type": "WHEN",
+  "key": "about 32 s",
+  "accept": "29-35 s",
+  "answers": {
+   "FULL": {
+    "answer": "32",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "32",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "32",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "32",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "32",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "32",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which appears first: the player in a white number 33 jersey or the player in a white number 32 jersey?",
+  "type": "ORDER",
+  "key": "number 33",
+  "accept": "33 first",
+  "answers": {
+   "FULL": {
+    "answer": "number 33 (Pippen)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the number 33",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "33",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "Number 33",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "number 33",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "number 33",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many different games (different arenas/team match-ups) are shown in the video in total?",
+  "type": "COUNT",
+  "key": "9",
+  "accept": "8-10",
+  "answers": {
+   "FULL": {
+    "answer": "9",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "9",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "9",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "9",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "9",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The first dunk is replayed from an unusual camera position. Where is that camera?",
+  "type": "DETAIL",
+  "key": "directly above the basket, looking down",
+  "accept": "overhead / above the hoop / looking down at the rim",
+  "answers": {
+   "FULL": {
+    "answer": "directly above the rim, looking down at the basket",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "directly overhead, above the basket looking down",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "above/behind the rim, looking down through the hoop (backboard camera)",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "Directly above the hoop, looking down at the rim",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "directly above/behind the rim looking down (basket camera)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "overhead, above the basket looking down on the rim",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What is shown immediately after the replay of the first dunk?",
+  "type": "CHANGE",
+  "key": "the team's bench players celebrating",
+  "accept": "bench/teammates celebrating or jumping",
+  "answers": {
+   "FULL": {
+    "answer": "the bench/teammates celebrating",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the team bench celebrating (Grizzlies players jumping)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the bench celebrating",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The team bench celebrating/reacting",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "players on the bench celebrating/reacting",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the bench/teammates celebrating",
+    "mark": 1
+   }
+  }
+ }
+]

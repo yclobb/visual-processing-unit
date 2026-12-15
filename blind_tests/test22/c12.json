@@ -1,0 +1,170 @@
+[
+ {
+  "question": "In the very first shot (before the screen goes black), what colour is the train coming toward the camera on the lower tracks?",
+  "type": "DETAIL",
+  "key": "red",
+  "accept": "red (the train on the bridge above is a different, orange/yellow-striped one)",
+  "answers": {
+   "FULL": {
+    "answer": "red",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "red",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Around the half-minute mark a poster for a rail pass is shown beside two trains. What is then drawn over that poster?",
+  "type": "DETAIL",
+  "key": "a big red X (crossed out)",
+  "accept": "red X / red cross / crossed out",
+  "answers": {
+   "FULL": {
+    "answer": "a big red X",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a big red X (crossed out)",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a big red X",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "a big red X (crossed out)",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "a big red X (cross)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: an overhead (bird's-eye) view of houses and trees, or a hand holding up a light blue card in front of a dark red train?",
+  "type": "ORDER",
+  "key": "the overhead view of houses",
+  "accept": "overhead/aerial view first (~32.5-35.5 s), card later (~38.5 s)",
+  "answers": {
+   "FULL": {
+    "answer": "the overhead view of houses and trees (about 33 s), before the hand holding the card (about 39 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the overhead view of houses and trees",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the overhead view of houses and trees",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the overhead view of houses and trees",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the overhead view of houses and trees",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Between about 31 s and 50 s, how many cuts to a new shot are there? (Count only real scene changes, not graphics drawn over a shot.)",
+  "type": "COUNT",
+  "key": "7",
+  "accept": "6-8",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "8",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "7",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the video first switch to a crowded street at night?",
+  "type": "WHEN",
+  "key": "about 76 s",
+  "accept": "73-79 s (+-3 s around 76)",
+  "answers": {
+   "FULL": {
+    "answer": "76",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "75",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "75",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "76",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "75.5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The sound stays at a fairly steady level with music throughout. At about what second is there a single clearly quieter moment?",
+  "type": "SOUND",
+  "key": "about 60 s",
+  "accept": "58-62 s (+-2 s)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "50",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "50",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "50",
+    "mark": 0
+   }
+  }
+ }
+]

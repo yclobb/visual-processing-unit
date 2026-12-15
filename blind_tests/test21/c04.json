@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second does the man first take his hat off?",
+  "type": "WHEN",
+  "key": "about 17 s",
+  "accept": "14-20 s",
+  "answers": {
+   "FULL": {
+    "answer": "17",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "56",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "17",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "17",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "17",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many separate times is his hat completely off his head?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "exactly 2 (~17 s, and ~54.5-59.5 s when he spins it)",
+  "answers": {
+   "FULL": {
+    "answer": "2",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "1",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "2",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: he fans out a deck of cards toward the camera, or he spins his hat on one finger?",
+  "type": "ORDER",
+  "key": "fans out the cards",
+  "accept": "cards first",
+  "answers": {
+   "FULL": {
+    "answer": "fans out a deck of cards toward the camera",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "fans out a deck of cards",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "fans out the deck of cards",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "fans out the deck of cards",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "fans out a deck of cards first",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "he fans out a deck of cards toward the camera",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What does he briefly hold up beside his face around 11-12 s?",
+  "type": "DETAIL",
+  "key": "a playing card",
+  "accept": "a card",
+  "answers": {
+   "FULL": {
+    "answer": "a playing card",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a playing card",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a playing card",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "a playing card",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "a playing card",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a playing card",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the second half of the clip, at about what second does the sound drop to almost nothing for a moment?",
+  "type": "SOUND",
+  "key": "about 58 s",
+  "accept": "56-61 s",
+  "answers": {
+   "FULL": {
+    "answer": "63",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "51",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "58",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "58",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "58",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "58",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour are the sparkly particles that burst across the screen around 38-40 s?",
+  "type": "DETAIL",
+  "key": "teal / blue-green",
+  "accept": "teal, turquoise, cyan, blue-green or green",
+  "answers": {
+   "FULL": {
+    "answer": "teal / cyan",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "blue/teal",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "teal/cyan",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "green",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "red",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "cyan/teal (blue-green)",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "question": "What colour fills the whole screen in the very first second of the video?",
+  "type": "DETAIL",
+  "key": "orange",
+  "accept": "orange (blue is the later title screen = wrong)",
+  "answers": {
+   "FULL": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "orange",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second do the person's hands first appear?",
+  "type": "WHEN",
+  "key": "about 6 s",
+  "accept": "4-8 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 6 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 5.7 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 5.7 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "5.7",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "5.7",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which is shown first: a finished paper crane, or a flat, unfolded square sheet of paper?",
+  "type": "ORDER",
+  "key": "the finished paper crane",
+  "accept": "finished crane first (~6-13 s), flat square later (~13.5 s on)",
+  "answers": {
+   "FULL": {
+    "answer": "the finished paper crane",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "finished paper crane first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the finished paper crane",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "a finished paper crane",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the finished paper crane",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the finished paper crane",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the paper first get folded into a long, narrow rectangle (about half as wide as the square)?",
+  "type": "WHEN",
+  "key": "about 51 s",
+  "accept": "49-53 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 51 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "51",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "about 51 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 50.5 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "51",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "51",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound get clearly louder, with much stronger bass, and stay that way for the rest of the video?",
+  "type": "SOUND",
+  "key": "about 16 s",
+  "accept": "14-18 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 14 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "6",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "about 15 s",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "about 16 s",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "16",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "16",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Near the end (around 76 s), what changes about how the square sheet is placed on the table?",
+  "type": "CHANGE",
+  "key": "it is turned 45 degrees so it sits as a diamond (corner pointing up)",
+  "accept": "rotated / turned to a diamond shape / corner pointing toward the camera or up",
+  "answers": {
+   "FULL": {
+    "answer": "it is turned 45 degrees into a diamond (corner pointing up/down)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it is rotated 45 degrees into a diamond orientation",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "it is turned 45 degrees into a diamond",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "it is turned 45 degrees so it sits as a diamond (corner pointing toward you)",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "it is rotated 45 degrees into a diamond orientation",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "it is rotated 45 degrees so it sits as a diamond (corner pointing toward the viewer)",
+    "mark": 1
+   }
+  }
+ }
+]

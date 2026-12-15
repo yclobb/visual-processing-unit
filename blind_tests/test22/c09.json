@@ -1,0 +1,170 @@
+[
+ {
+  "question": "How many cuts to a different camera angle or shot are there in the whole video?",
+  "type": "COUNT",
+  "key": "0 (one continuous wide shot)",
+  "accept": "0 / none",
+  "answers": {
+   "FULL": {
+    "answer": "0",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "0",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "0",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "0",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "0",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "A purple caption banner pops up at the bottom left several times. How many separate times does a banner appear?",
+  "type": "COUNT",
+  "key": "6",
+  "accept": "6 (a new banner replacing the previous one counts as a new appearance)",
+  "answers": {
+   "FULL": {
+    "answer": "6",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "6",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "6",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the first purple caption banner appear?",
+  "type": "WHEN",
+  "key": "about 10 s",
+  "accept": "7-13 s",
+  "answers": {
+   "FULL": {
+    "answer": "10",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "about 10 s",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "about 9.5 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 9.5 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "10",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Between about which seconds does the bass (low end) drop out of the music before coming back?",
+  "type": "SOUND",
+  "key": "from about 25 s to about 38 s",
+  "accept": "start 23-28 s AND end 36-41 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 44 to 52",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "about 29 s to 36 s",
+    "mark": 0.5
+   },
+   "VPU4": {
+    "answer": "about 26 s to 38 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "about 26 to 38 s",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "26 to 38",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the first purple caption banner, or the bass dropping out of the music?",
+  "type": "ORDER",
+  "key": "the caption banner",
+  "accept": "banner/caption first",
+  "answers": {
+   "FULL": {
+    "answer": "the first purple caption banner",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the first purple caption banner",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the first purple caption banner",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "the first purple caption banner",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "the first purple caption banner",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour are the trousers of the man in the black T-shirt leading at the front centre?",
+  "type": "DETAIL",
+  "key": "khaki / olive (beige-green) cargo trousers",
+  "accept": "khaki, olive, tan, beige or light brown-green",
+  "answers": {
+   "FULL": {
+    "answer": "khaki / olive",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "khaki / olive-beige",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "khaki / olive green",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "khaki / olive-beige",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "khaki / olive-tan",
+    "mark": 1
+   }
+  }
+ }
+]

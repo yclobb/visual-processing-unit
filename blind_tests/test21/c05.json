@@ -1,0 +1,194 @@
+[
+ {
+  "question": "At about what second is any sound first heard?",
+  "type": "SOUND",
+  "key": "about 8 s",
+  "accept": "7-9 s",
+  "answers": {
+   "FULL": {
+    "answer": "9",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "10",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "8",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "8",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "8",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "8",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the lecturer first appear wearing a patterned orange/red vest?",
+  "type": "WHEN",
+  "key": "about 67.5 s",
+  "accept": "65-70 s",
+  "answers": {
+   "FULL": {
+    "answer": "68",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "67",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "68",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "67",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "67",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "67",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which comes first: the lecturer in a black shirt drawing a wavy curve, or the lecturer in a dark checkered sweater drawing a graph with a long wooden stick?",
+  "type": "ORDER",
+  "key": "checkered sweater with the stick",
+  "accept": "sweater first",
+  "answers": {
+   "FULL": {
+    "answer": "the dark checkered sweater with the long wooden stick",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "checkered sweater with wooden stick",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "checkered sweater drawing the graph with the stick",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "checkered sweater drawing a graph with the wooden stick",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "checkered sweater with the wooden stick comes first",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the lecturer in the checkered sweater drawing a graph with the wooden stick",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many cuts to a new shot are there between 20 s and 40 s?",
+  "type": "COUNT",
+  "key": "10",
+  "accept": "9-11",
+  "answers": {
+   "FULL": {
+    "answer": "10",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "8",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "10",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "10",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "10",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour chalk is used for the force arrows on the pendulum drawing?",
+  "type": "DETAIL",
+  "key": "pink",
+  "accept": "pink / red-pink",
+  "answers": {
+   "FULL": {
+    "answer": "pink",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "pink/red",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "yellow",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "pink/red",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "pink/red",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "pink/red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What about the lecturer himself keeps changing from scene to scene?",
+  "type": "CHANGE",
+  "key": "his clothes",
+  "accept": "clothes/outfit/shirt colour (blue shirt, white shirt, checkered sweater, black shirt, orange vest)",
+  "answers": {
+   "FULL": {
+    "answer": "his clothing (shirt/sweater/vest changes)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "his clothes (shirt/sweater/vest)",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "his clothes (shirt/sweater/vest) change",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "his clothes (shirt/sweater/vest)",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "his clothes (shirt/sweater/vest) keep changing",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "his clothes (shirt/sweater/vest change each scene)",
+    "mark": 1
+   }
+  }
+ }
+]

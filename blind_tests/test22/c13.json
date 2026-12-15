@@ -1,0 +1,170 @@
+[
+ {
+  "question": "Put these foods in the order the gadget processes them in the video: carrot, cucumber, nuts, spring onion.",
+  "type": "ORDER",
+  "key": "cucumber, spring onion, carrot, nuts",
+  "accept": "exactly this order",
+  "answers": {
+   "FULL": {
+    "answer": "cucumber, spring onion, carrot, nuts",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "cucumber, spring onion, carrot, nuts",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "cucumber, spring onion, carrot, nuts",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "cucumber, spring onion, carrot, nuts",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "cucumber, spring onion, carrot, nuts",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second do the nuts first appear on screen?",
+  "type": "WHEN",
+  "key": "about 65.5 s",
+  "accept": "62.5-68.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "66",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "65",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "65",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "65",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "65.5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "During the nut-chopping part, something is briefly drawn on screen to point at the top of the gadget's lid. What is it?",
+  "type": "DETAIL",
+  "key": "a red circle",
+  "accept": "red circle / red ring highlight (~72.5-74 s)",
+  "answers": {
+   "FULL": {
+    "answer": "a red circle",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a red circle",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "a red circle",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "a red arrow",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "a red arrow",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "When a carrot is cut lengthwise with a knife on a white board, how many carrot pieces are lying on the board right afterwards?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Carrot goes through the gadget twice. How does what comes out the second time differ from the first time?",
+  "type": "CHANGE",
+  "key": "small diced bits instead of round slices",
+  "accept": "first: round coin slices; second: small chunks/dice/triangular bits",
+  "answers": {
+   "FULL": {
+    "answer": "the first time it comes out as round slices, the second time as small diced chunks",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "first time round slices; second time small chopped bits/flakes",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "first time round slices, second time small diced cubes",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "second time it comes out as small diced chunks instead of thin round slices",
+    "mark": 1
+   },
+   "VPU5b": {
+    "answer": "first time thin round slices, second time small diced/chopped bits",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Most of the clip has steady sound. At about what second does it go almost silent for the longest/quietest gap?",
+  "type": "SOUND",
+  "key": "about 56-59 s",
+  "accept": "any time 55-60 s",
+  "answers": {
+   "FULL": {
+    "answer": "58",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "64",
+    "mark": 0
+   },
+   "VPU4": {
+    "answer": "64",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "64",
+    "mark": 0
+   },
+   "VPU5b": {
+    "answer": "64",
+    "mark": 0
+   }
+  }
+ }
+]

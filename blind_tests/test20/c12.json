@@ -1,0 +1,146 @@
+[
+ {
+  "question": "At about what second does a real-life photo of a pregnant woman first appear over the game footage?",
+  "type": "WHEN",
+  "key": "about 8.5 s",
+  "accept": "any time from 6 to 11 s",
+  "answers": {
+   "FULL": {
+    "answer": "9",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "9",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "12.5",
+    "mark": 0
+   },
+   "VPU2": {
+    "answer": "13.7",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "How many different real-life (non-game) photos are shown in the first 16 seconds?",
+  "type": "COUNT",
+  "key": "4",
+  "accept": "exactly 4 (pregnant woman; woman on couch with baby and dog; woman holding baby indoors; woman with baby in a park)",
+  "answers": {
+   "FULL": {
+    "answer": "4",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "4",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "3",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Besides the people, what animal is visible in the photo of the woman lying on a couch?",
+  "type": "DETAIL",
+  "key": "a dog",
+  "accept": "dog / puppy",
+  "answers": {
+   "FULL": {
+    "answer": "A dog",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a dog",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a dog",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "A dog",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which happens first: the player opens the inventory/crafting screen, or the player punches a tree?",
+  "type": "ORDER",
+  "key": "opens the inventory screen first",
+  "accept": "inventory/crafting menu first (~29.5 s), tree punching later (~38-41 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The player opens the inventory/crafting screen first (about 30 s), then punches a tree (about 39 s)",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the player opens the inventory/crafting screen",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the inventory/crafting screen",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "The player punches a tree first",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second is the audio at its quietest point of the whole clip?",
+  "type": "SOUND",
+  "key": "about 77 s",
+  "accept": "75-79 s",
+  "answers": {
+   "FULL": {
+    "answer": "30",
+    "mark": 0
+   },
+   "PLAIN": {
+    "answer": "31",
+    "mark": 0
+   },
+   "VPU": {
+    "answer": "78",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "76",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What block does the player have placed on the ground at the very end of the clip?",
+  "type": "CHANGE",
+  "key": "a crafting table",
+  "accept": "crafting table / workbench",
+  "answers": {
+   "FULL": {
+    "answer": "A crafting table",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "a crafting table",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a crafting table",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "A crafting table",
+    "mark": 1
+   }
+  }
+ }
+]

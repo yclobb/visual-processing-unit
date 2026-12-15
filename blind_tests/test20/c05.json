@@ -1,0 +1,146 @@
+[
+ {
+  "question": "In the security-camera street footage, two people stand by a building. What colour is the hat of one of them?",
+  "type": "DETAIL",
+  "key": "Orange-red",
+  "accept": "orange, red or orange-red",
+  "answers": {
+   "FULL": {
+    "answer": "Orange-red",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "orange/red",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "orange",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "orange",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the studio with the presenter disappear and the video switch to full-screen outside footage?",
+  "type": "WHEN",
+  "key": "About 49.5 s",
+  "accept": "46.5-52.5 s (+-3 s)",
+  "answers": {
+   "FULL": {
+    "answer": "50 s",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "49",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "49.5",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "49.5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "On the big screen behind the presenter, which is shown first: a bearded man in camouflage clothing, or crying women standing with police?",
+  "type": "ORDER",
+  "key": "The crying women with police come first",
+  "accept": "women/police first (0-10.5 s), bearded man later (~21.5-28 s)",
+  "answers": {
+   "FULL": {
+    "answer": "The crying women with police come first",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the crying women with police (from 0 s) come first",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the crying women with police",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "crying women with police",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "From the moment the studio disappears until the end of the video, how many different shots are shown?",
+  "type": "COUNT",
+  "key": "7",
+  "accept": "6-8",
+  "answers": {
+   "FULL": {
+    "answer": "7",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "7",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "7",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The sound cuts out completely twice, a few seconds apart. At about what seconds?",
+  "type": "SOUND",
+  "key": "About 49 s and 53 s",
+  "accept": "both, each +-1 s",
+  "answers": {
+   "FULL": {
+    "answer": "about 54 s and 57 s",
+    "mark": 0.5
+   },
+   "PLAIN": {
+    "answer": "about 53 s and 57 s",
+    "mark": 0.5
+   },
+   "VPU": {
+    "answer": "about 50 s and 54 s",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "about 52.7 and 56.7",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "In the security-camera clip, what happens right after a glass door beside the two people swings open?",
+  "type": "CHANGE",
+  "key": "A blast hits: dust/smoke fills the scene, the people are knocked down and the spot ends up almost empty",
+  "accept": "explosion/blast, people knocked over or disappear, dust/smoke",
+  "answers": {
+   "FULL": {
+    "answer": "An explosion blast hits; the people are knocked down / duck and the view whites out",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "an explosion blast hits: debris flies and the people are knocked back/run",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "an explosion blast hits and the people are knocked back/flee",
+    "mark": 1
+   },
+   "VPU2": {
+    "answer": "an explosion blast hits the street",
+    "mark": 1
+   }
+  }
+ }
+]

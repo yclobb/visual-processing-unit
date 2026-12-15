@@ -1,0 +1,194 @@
+[
+ {
+  "question": "After a long stretch with very little bass, at about what second does the low/bass sound suddenly jump up, around when a new character arrives?",
+  "type": "SOUND",
+  "key": "about 38 s",
+  "accept": "35-41 s",
+  "answers": {
+   "FULL": {
+    "answer": "39",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "38",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "39",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "38",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "38",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "38",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Which character appears first: the orange chestnut-headed character or the blue character with an acorn cap?",
+  "type": "ORDER",
+  "key": "the chestnut-headed character",
+  "accept": "chestnut / orange one first",
+  "answers": {
+   "FULL": {
+    "answer": "the orange chestnut-headed character",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "the orange chestnut-headed character",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "the orange chestnut-headed character",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "The orange chestnut-headed character",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "the orange chestnut-headed character",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "the orange chestnut-headed character",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second is the newly hatched yellow chick first seen?",
+  "type": "WHEN",
+  "key": "about 73 s",
+  "accept": "70-76 s",
+  "answers": {
+   "FULL": {
+    "answer": "73",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "73",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "73",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "73",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "74",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "73",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the forest stream scene shortly after the opening, a small object is briefly carried along the water. What is it?",
+  "type": "DETAIL",
+  "key": "a white egg",
+  "accept": "egg (white/pale)",
+  "answers": {
+   "FULL": {
+    "answer": "an egg",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "an egg",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "a leaf",
+    "mark": 0
+   },
+   "VPU3": {
+    "answer": "A leaf",
+    "mark": 0
+   },
+   "EVEN": {
+    "answer": "an egg",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "an egg",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many eggs are in the nest by the water at the very beginning?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "3",
+  "answers": {
+   "FULL": {
+    "answer": "3",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "3",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Just before the screen first goes black after the nest scene, what happens to one of the eggs?",
+  "type": "CHANGE",
+  "key": "it rolls out of the nest and falls into the water",
+  "accept": "falls/rolls into the water or floats away",
+  "answers": {
+   "FULL": {
+    "answer": "it rolls off the nest into the water and floats away",
+    "mark": 1
+   },
+   "PLAIN": {
+    "answer": "it rolls out of the nest into the water and floats away",
+    "mark": 1
+   },
+   "VPU": {
+    "answer": "it rolls off and falls into the water",
+    "mark": 1
+   },
+   "VPU3": {
+    "answer": "It rolls out of the nest and falls into the water",
+    "mark": 1
+   },
+   "EVEN": {
+    "answer": "it rolls out of the nest into the water",
+    "mark": 1
+   },
+   "VPU4": {
+    "answer": "It falls/rolls out of the nest into the water",
+    "mark": 1
+   }
+  }
+ }
+]
