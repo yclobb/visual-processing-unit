@@ -1,0 +1,98 @@
+[
+ {
+  "question": "In the office scene where the sick man sits alone at a computer desk blowing his nose, what colour are his clothes?",
+  "type": "DETAIL",
+  "key": "Purple",
+  "accept": "purple / violet / lilac",
+  "answers": {
+   "PLAIN": {
+    "answer": "purple",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Purple",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Put these three things in the order they first appear: a toilet bowl, a yellow-orange sponge, a water-cooler bottle.",
+  "type": "ORDER",
+  "key": "Water-cooler bottle, sponge, toilet bowl",
+  "accept": "exact order only",
+  "answers": {
+   "PLAIN": {
+    "answer": "water-cooler bottle, sponge, toilet bowl",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Toilet bowl, water-cooler bottle, sponge",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does the man appear with a metal tap (faucet) in place of his nose?",
+  "type": "WHEN",
+  "key": "58 s",
+  "accept": "55-61 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 59 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 58.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Around the middle of the clip, the man's nose seems to be on fire. Which object is shown immediately before that shot?",
+  "type": "ORDER",
+  "key": "A glowing red heater / grill (black box with red-hot front, sparks)",
+  "accept": "heater, grill, radiant/electric heater, hot coals box or equivalent",
+  "answers": {
+   "PLAIN": {
+    "answer": "a toilet bowl",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "The yellow-orange sponge (in a green puddle)",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "In the last 25 seconds of the clip the sound suddenly collapses from loud to very quiet. At about what second?",
+  "type": "SOUND",
+  "key": "68 s",
+  "accept": "65-71 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 68 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 68 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the liquid rises over the man's head and the picture goes dark, two small glowing orange circles appear and grow. What do they turn out to be, and who is then seen there?",
+  "type": "CHANGE",
+  "key": "The openings of his nostrils seen from inside (the nose as a cave); the man himself, tiny, lying/crawling on the floor",
+  "accept": "must say the man himself lying/crawling inside; circles = nostrils / holes / cave openings",
+  "answers": {
+   "PLAIN": {
+    "answer": "The two nostril openings of a giant nose, seen from inside like a cave; the man himself is then seen there, tiny, inside",
+    "mark": 0.5
+   },
+   "VPU5": {
+    "answer": "The openings of his own nostrils seen from inside the nose/cave; the man himself (tiny) is seen there, crawling in/looking in",
+    "mark": 1
+   }
+  }
+ }
+]

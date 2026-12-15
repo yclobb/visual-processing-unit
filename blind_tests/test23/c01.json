@@ -1,0 +1,98 @@
+[
+ {
+  "question": "In the opening shot of the ingredients, which item is missing at the very first moment and then appears within the first second?",
+  "type": "DETAIL",
+  "key": "The metal bowl of raw minced meat",
+  "accept": "Bowl of (ground/minced) meat",
+  "answers": {
+   "PLAIN": {
+    "answer": "The steel bowl of raw minced meat (left side)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The metal bowl of raw minced meat",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second are the green peas tipped into the pan?",
+  "type": "WHEN",
+  "key": "About 17 s",
+  "accept": "14-20 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 16-17 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 17 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the second round of frying, after the cooked vegetables have been moved to a glass bowl, list the order in which these go into the pan: tomato, onion, fish sauce (from a bottle), garlic.",
+  "type": "ORDER",
+  "key": "Garlic, onion, fish sauce, tomato",
+  "accept": "Exactly this order",
+  "answers": {
+   "PLAIN": {
+    "answer": "Garlic, onion, fish sauce, tomato",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Garlic, onion, fish sauce, tomato",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What carries the garlic and onion to the pan, and what carries the chopped tomato? Give the object and colour of each.",
+  "type": "DETAIL",
+  "key": "A blue plate for garlic and onion; a white cutting board for the tomato",
+  "accept": "Both needed: blue plate/dish, and white board/tray",
+  "answers": {
+   "PLAIN": {
+    "answer": "Garlic and onion: a blue plate; tomato: a white cutting board",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Garlic and onion: a blue plate; tomato: a white plate (guess)",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "In the last 10 seconds, what happens to the cookware on screen, and what is the first thing put into it?",
+  "type": "CHANGE",
+  "key": "The black non-stick pan is replaced by an empty stainless steel pan/pot; oil is poured in first",
+  "accept": "Must say a steel/silver pan or pot appears AND oil",
+  "answers": {
+   "PLAIN": {
+    "answer": "The frying pan is replaced by a stainless steel pot/deep pan set on the stove (about 75-76 s); oil goes in first",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The dark frying pan is replaced by a stainless steel pot/pan; oil goes in first (from a small glass bowl)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the last 25 seconds there is a stretch where the high-pitched, hissing part of the sound is stronger than in the rest of the clip. At about what second does that hiss drop back down?",
+  "type": "SOUND",
+  "key": "About 74 s",
+  "accept": "71-77 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 75 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 78 s",
+    "mark": 0.5
+   }
+  }
+ }
+]

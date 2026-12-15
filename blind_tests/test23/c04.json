@@ -1,0 +1,98 @@
+[
+ {
+  "question": "How many different double-page spreads of the notebook are shown?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "2 only",
+  "answers": {
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the closed wooden door open and a uniformed zombie come through?",
+  "type": "WHEN",
+  "key": "about 23 s",
+  "accept": "20-26 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 24 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 23.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the small wall light on the dark red wall has been red for a few seconds, what colour does it become, and at about what second?",
+  "type": "CHANGE",
+  "key": "Green, at about 65-66 s",
+  "accept": "green and 62-69 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "Green, at about 77 s",
+    "mark": 0.5
+   },
+   "VPU5": {
+    "answer": "Green, at about 77-78 s",
+    "mark": 0.5
+   }
+  }
+ },
+ {
+  "question": "Put these in order: (A) a zombie in a checked/plaid shirt grabs the man from behind, (B) the notebook is shown, (C) the man is grabbed by a long-haired zombie, (D) a zombie in a blue uniform shirt is shot at in a doorway.",
+  "type": "ORDER",
+  "key": "B, D, A, C",
+  "accept": "exact order B-D-A-C",
+  "answers": {
+   "PLAIN": {
+    "answer": "B, D, A, C",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "B, D, A, C",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "During which seconds is the sound at its quietest in the whole clip, nearly silent?",
+  "type": "SOUND",
+  "key": "about 13-17 s (lowest at 14 and 16 s)",
+  "accept": "any time or range within 12-18 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 14-17 s (while the notebook is shown)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 14-18 s (while the notebook is shown)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What appears on the man's neck and collar after the struggle at about 33-36 s that was not there before it?",
+  "type": "CHANGE",
+  "key": "Red blood / a bloody wound on his neck",
+  "accept": "blood, red stain or wound on neck/collar",
+  "answers": {
+   "PLAIN": {
+    "answer": "Blood (red bloodstains on his neck and collar)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Blood (red blood stains on his neck and collar)",
+    "mark": 1
+   }
+  }
+ }
+]

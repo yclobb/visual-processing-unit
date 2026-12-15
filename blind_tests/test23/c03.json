@@ -1,0 +1,98 @@
+[
+ {
+  "question": "How many cuts to a new camera shot are there between 5 s and 30 s? (Windows or images changing on the computer screen do not count as cuts.)",
+  "type": "COUNT",
+  "key": "5",
+  "accept": "5 only",
+  "answers": {
+   "PLAIN": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "4",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "At about what second does the wall-mounted device next to the shutter turn from red to green?",
+  "type": "WHEN",
+  "key": "about 43 s",
+  "accept": "40-46 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 42 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 43 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "On the computer, what replaces the camera footage at about 24-25 s, and what colour is the highlighted part?",
+  "type": "DETAIL",
+  "key": "A floor plan / map of the building, with a red highlighted area",
+  "accept": "needs both map/floor plan and red (pinkish red ok)",
+  "answers": {
+   "PLAIN": {
+    "answer": "A floor plan/map of the building; the highlighted part is red",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A floor plan/map of the building; the highlighted part is red",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After the man crawls under the shutter, there is a close front view of him holding his flashlight. At about what second does that front view begin?",
+  "type": "WHEN",
+  "key": "about 54 s",
+  "accept": "51-57 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 54 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 54 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After a quiet stretch from about 30 s, at about what second does the sound suddenly jump much louder?",
+  "type": "SOUND",
+  "key": "about 41 s",
+  "accept": "38-44 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 47 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "About 42 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "In the dark room near the end, which does the flashlight light up first: the wall board covered with pinned papers and a red patch, or the bright narrow oval spot on a wall? Give also the approximate second of the first one.",
+  "type": "ORDER",
+  "key": "The bright narrow oval spot, at about 71 s (the board comes at about 76 s)",
+  "accept": "oval spot first; time 68-74 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "The bright narrow oval spot first, at about 71 s (the board comes at about 75 s)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "The bright narrow oval spot on a wall, at about 70-71 s (the paper board comes later, about 76 s)",
+    "mark": 1
+   }
+  }
+ }
+]

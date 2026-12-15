@@ -1,0 +1,98 @@
+[
+ {
+  "question": "Between the completely black screen and the completely white screen, how many different landscape shots are shown?",
+  "type": "COUNT",
+  "key": "5",
+  "accept": "exactly 5",
+  "answers": {
+   "PLAIN": {
+    "answer": "5",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "5",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second does the sound drop to near-total silence, the quietest point of the clip?",
+  "type": "SOUND",
+  "key": "17-18 s",
+  "accept": "14-21 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 18.5 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 18.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second do we see a blue car lying upside down on its roof?",
+  "type": "WHEN",
+  "key": "60 s",
+  "accept": "57-63 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 60 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 60 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Put these in the order they first appear: a skull, a view out of a cave onto blue sky and greenery, a bare dead tree against a low sun.",
+  "type": "ORDER",
+  "key": "Skull, bare tree, cave view",
+  "accept": "exact order only",
+  "answers": {
+   "PLAIN": {
+    "answer": "skull, bare dead tree, view out of the cave",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Bare dead tree, skull, cave view",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Early on, a red nose swells into a round ball laced with glowing green lines and bursts. What does it turn into right after?",
+  "type": "CHANGE",
+  "key": "An erupting volcano with flowing lava",
+  "accept": "volcano / lava mountain",
+  "answers": {
+   "PLAIN": {
+    "answer": "a volcano erupting with lava (nose-shaped)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "An erupting volcano (nose-shaped, flowing lava)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "When the man lies on the lava slope and the lava reaches him, which part of his face is shown in close-up being covered by the lava just before the screen goes black?",
+  "type": "DETAIL",
+  "key": "His nose / nostrils",
+  "accept": "nose or nostrils",
+  "answers": {
+   "PLAIN": {
+    "answer": "his nose (nostrils)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "His nose (nostrils)",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "question": "At about what second does a burst of white light rays radiate out from the character?",
+  "type": "WHEN",
+  "key": "43.5 s",
+  "accept": "40.5-46.5 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 44 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 41 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many times does the screen go completely (or almost completely) black between scenes?",
+  "type": "COUNT",
+  "key": "2",
+  "accept": "exactly 2",
+  "answers": {
+   "PLAIN": {
+    "answer": "2",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "2",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second do floating purple blocks first come into view in the sky?",
+  "type": "WHEN",
+  "key": "24 s",
+  "accept": "21-27 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 24 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 24.5 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What small object appears in the lower right corner while the screen is black?",
+  "type": "DETAIL",
+  "key": "A small gold/yellow cube",
+  "accept": "gold, yellow or brownish cube/box",
+  "answers": {
+   "PLAIN": {
+    "answer": "a small golden/yellow cube (spinning loading cube)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A small golden/yellow cube (hexahedron loading icon)",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "After 20 s, the sound suddenly collapses from its loudest, bass-heavy stretch to very quiet. At about what second does this drop happen?",
+  "type": "SOUND",
+  "key": "50 s",
+  "accept": "47-53 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 77 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "About 50 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colours are the sky/background at the start, just before the character goes through the first door (about 49 s), and in the place just after it?",
+  "type": "CHANGE",
+  "key": "Cyan/light blue, then purple-pink, then black with a dark red grid",
+  "accept": "needs all three: blue/cyan; pink/purple/magenta; black/dark with red or pink grid lines",
+  "answers": {
+   "PLAIN": {
+    "answer": "Start: bright cyan/turquoise blue; before the door (~49 s): pink/magenta-purple sunset; after it: black with a dark red/pink grid",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Start: bright cyan/turquoise blue; just before the door: purple to pink sunset; after it: black with a dark red grid",
+    "mark": 1
+   }
+  }
+ }
+]

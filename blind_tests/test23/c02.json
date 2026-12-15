@@ -1,0 +1,98 @@
+[
+ {
+  "question": "How many separate times is the lid put onto the pot during the clip?",
+  "type": "COUNT",
+  "key": "3",
+  "accept": "Exactly 3",
+  "answers": {
+   "PLAIN": {
+    "answer": "3",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "3",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour is the cap or top of the bottle that the dark sauce is poured from near the start?",
+  "type": "DETAIL",
+  "key": "Green",
+  "accept": "Green",
+  "answers": {
+   "PLAIN": {
+    "answer": "Green",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Green",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "Put these in order: potato/carrot/pea mix is added, bay leaves are added, dark sauce is poured in, clear water is poured in.",
+  "type": "ORDER",
+  "key": "Dark sauce, bay leaves, water, vegetable mix",
+  "accept": "Exactly this order",
+  "answers": {
+   "PLAIN": {
+    "answer": "Dark sauce, bay leaves, clear water, potato/carrot/pea mix",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Dark sauce, bay leaves, potato/carrot/pea mix, clear water",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "While the finished plate of rice and meat is on screen, a new object is set down behind it. What is it, and at about what second?",
+  "type": "WHEN",
+  "key": "A glass (with a drink), at about 74 s",
+  "accept": "Glass/drink AND 71-77 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "A glass of milky/pale drink, at about 73-74 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A glass of milky/beige drink, at about 74 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What two things enter the picture in the final second, and what happens to the large dish title at that moment?",
+  "type": "CHANGE",
+  "key": "A fork and a spoon enter; the large title disappears (replaced by a tiny credit line)",
+  "accept": "Fork and spoon AND title gone/replaced by small text",
+  "answers": {
+   "PLAIN": {
+    "answer": "A fork and a spoon (held in two hands); the large title 'PORK GINILING' disappears, replaced by small '(c) 2020 ULAMPINOY'",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "A fork and a spoon (held by hands); the PORK GINILING title disappears, replaced by small '© 2020 Ulampinoy' text",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "The sound has one clearly quieter stretch lasting around 10 seconds. At about what second does it begin?",
+  "type": "SOUND",
+  "key": "About 28 s",
+  "accept": "25-31 s (+-3 s)",
+  "answers": {
+   "PLAIN": {
+    "answer": "About 59 s",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "About 28 s",
+    "mark": 1
+   }
+  }
+ }
+]

@@ -33,20 +33,23 @@ a sound is music before a musical key is printed.
 
 ## Does it help?
 
-Tested blind on 15 new clips with 90 hard questions. One AI agent wrote the questions, others answered them seeing only one kind
-of pack, and another graded the shuffled answers without knowing which pack they came from.
+**Yes for sound, not yet for pictures.** We tested it blind in two rounds: 23 clips, 138 hard questions. One AI agent wrote the
+questions, others answered them seeing only one kind of pack, and another graded the shuffled answers without knowing which pack
+they came from. Both packs cost about 3,000 tokens per clip.
 
-| What the model was given | Tokens per clip | All 90 | Sound (15) | Other (75) |
-| --- | --- | --- | --- | --- |
-| **VPU pack** | ~3,000 | **79** | **10** | 69 |
-| Evenly spaced frames | ~3,000 | 76 | 7 | 69 |
-| One frame a second | ~6,000 | 73 | 5 | 68 |
+| Questions about | VPU pack | Evenly spaced frames |
+| --- | --- | --- |
+| **Sound (23)** | **16.5** | 11 |
+| Everything else (115) | 103 | **107** |
+| All (138) | 119.5 | 118 |
 
-**What this does and doesn't show.** VPU gave the best score at half the tokens of the full video, and a second reader of the
-same VPU packs scored 78.5. But the lead is 3 questions out of 90, which is small. All of it comes from sound; on everything
-else the packs tie. The question writers read sound from a loudness table, so these are questions about loudness and timing,
-not about what is being said. Questions, answers, grades and earlier rounds, including one where VPU lost, are in
-[`blind_tests/`](blind_tests/).
+- **Sound is where it helps.** Plain frames carry no sound, so their reader has to guess.
+- **On pictures it is slightly worse.** VPU uses more but smaller pictures, and its reader put things in the wrong order more often.
+- **Overall it is a tie.** VPU won the first round 79 to 76 (of 90) and lost the second 40.5 to 42 (of 48).
+- In the first round we also tried one frame a second, at twice the tokens. It scored 73.
+
+The question writers read sound from a loudness table, so the sound questions are about loudness and timing, not about what is
+being said. Every question, answer and grade is in [`blind_tests/`](blind_tests/).
 
 ## Try it
 
@@ -56,6 +59,7 @@ Python 3.12. The demo draws its own video, so it needs no footage, account or AP
 pip install -r requirements.txt
 python vpu/get_model.py        # optional: YAMNet, about 14 MB
 python demo.py
+python demo_video.py           # optional: turns the demo into a short film
 ```
 
 With your own video:

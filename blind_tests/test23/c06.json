@@ -1,0 +1,98 @@
+[
+ {
+  "question": "At about what second do large light rays start bursting out from above the character, and for about how long do they last?",
+  "type": "WHEN",
+  "key": "Start about 42.5 s, last about 3 s",
+  "accept": "start 39.5-45.5 s and duration 2-5 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 42 s, lasting about 4 s (to ~46 s)",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "About 43 s, lasting about 2-3 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "What colour is the lower half of the background in the first second, and what colour has it become by about 8 s?",
+  "type": "CHANGE",
+  "key": "Green (yellowish green), then cyan/light blue",
+  "accept": "green to blue/cyan/turquoise",
+  "answers": {
+   "PLAIN": {
+    "answer": "green (yellow-green) at first; bright cyan/turquoise by 8 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Yellow-green (olive/lime green) at first; bright cyan/turquoise by 8 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "At about what second is the sound at its quietest in the whole clip?",
+  "type": "SOUND",
+  "key": "45 s",
+  "accept": "42-48 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "about 79 s (the fade at the end)",
+    "mark": 0
+   },
+   "VPU5": {
+    "answer": "About 79 s (the very end)",
+    "mark": 0
+   }
+  }
+ },
+ {
+  "question": "Put these in order: (A) the character lands on the top of the tall arch by the treasure chest, (B) a dark doorway is seen in the purple block under the pillar, (C) the small lit window/panel in the tall pillar goes dark, (D) the small crate is moved off the top of the short pillar.",
+  "type": "ORDER",
+  "key": "C, A, D, B",
+  "accept": "exact order C-A-D-B",
+  "answers": {
+   "PLAIN": {
+    "answer": "C, A, D, B",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "C, A, D, B",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "When the crate is moved off the short pillar, what does it end up on, and at about what second?",
+  "type": "WHEN",
+  "key": "The small dark blue/purple block (switch) on the ground beside the pillar, about 64 s",
+  "accept": "blue/purple block, switch or button, and 61-67 s",
+  "answers": {
+   "PLAIN": {
+    "answer": "the small purple/blue block (switch) on the ground beside the pillar, at about 64 s",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "On top of the small dark blue/purple block on the ground at the right, at about 63 s",
+    "mark": 1
+   }
+  }
+ },
+ {
+  "question": "How many green cube-shaped trees stand on top of the tall arch, and are they the same size?",
+  "type": "COUNT",
+  "key": "2, one clearly larger than the other",
+  "accept": "2 and different sizes",
+  "answers": {
+   "PLAIN": {
+    "answer": "2; no, one is clearly bigger than the other",
+    "mark": 1
+   },
+   "VPU5": {
+    "answer": "Two; no, different sizes (small one on the left, bigger one on the right)",
+    "mark": 1
+   }
+  }
+ }
+]
