@@ -115,19 +115,19 @@ sight on normal hardware. One use we would like to test next is describing sound
 
 ## Who made it
 
-VPU is a solo project: one student came up with the idea, set the direction, and made the calls that shaped it.
+Just me. I came up with the idea and made the calls, Claude wrote the code.
 
-- **Pushed for a hybrid.** When the design was drifting towards a separate system that replaced pictures, they called for
-  combining pictures with notes. That is what VPU is today.
-- **Wanted one detector, not many.** They asked for scene changes and small flashes to be caught "using the same tech". `see.py`
-  now finds every picture event with one rule.
-- **Found the real bug.** VPU was printing musical keys over people talking. The AI blamed the measurement. They spotted that the
-  measurement was fine and the rule was too broad, then suggested a lightweight AI to tell music apart. On our interview clip,
-  false key lines went from 3 to 0.
-- **Insisted on blind tests.** They asked for videos of totally different kinds, then for another round on new ones. That round
-  showed an early 10-point lead was not real, so the results here are ones we can stand behind.
+- **Hybrid was my call.** The design was turning into a whole separate thing that replaced pictures. I said just use both,
+  pictures and notes, and that's what VPU is now.
+- **One detector, not a bunch.** I wanted scene changes and tiny flashes caught "using the same tech", so `see.py` finds every
+  picture event with one rule.
+- **The music bug.** VPU kept printing musical keys over people talking. The AI blamed the measurement, but the measurement was
+  fine, the rule was just too broad. I said use a lightweight AI to tell what's music, and fake key lines on the interview
+  clip went from 3 to 0.
+- **Blind tests.** I wanted totally different kinds of videos, then another round on new ones. Good thing too, because our early
+  10-point lead turned out to not be real.
 
-The code was written by Claude (Anthropic) under their direction. Claude agents also wrote, answered and graded the blind tests.
+Claude agents also wrote, answered and graded the blind tests.
 
 ## Built with
 
